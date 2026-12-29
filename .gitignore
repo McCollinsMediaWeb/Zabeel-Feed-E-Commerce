@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+# Next.js / build output
+.next/
+out/
+build/
+.cache/
+*.tsbuildinfo
+next-env.d.ts
+# Vercel
+.vercel/
+# environment variables and secrets (never commit)
+.env*
+!.env.example
+# database backups and dumps (never commit)
+*backup*.json
+*.sql
+*.dump
+*.bak
+# local media uploads (production uses Vercel Blob)
+/media/
+# logs and OS files
+npm-debug.log*
+.DS_Store

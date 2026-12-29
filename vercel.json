@@ -1,0 +1,9 @@
+{
+  "regions": ["fra1"],
+  "crons": [
+    {
+      "path": "/api/payments/ngenius/reconcile",
+      "schedule": "0 * * * *"
+    }
+  ]
+}

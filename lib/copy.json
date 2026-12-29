@@ -1,0 +1,703 @@
+{
+ "categories": {
+  "Horses": {
+   "intro": "Horse feed for flat racing, endurance, breeding and daily care. Speak with our nutrition team.",
+   "seoTitle": "Horse feed UAE | Zabeel Feed",
+   "seoDesc": "Horse feed for flat racing, endurance, breeding and daily care. Explore the Zabeel Feed range in the UAE."
+  },
+  "Camels": {
+   "intro": "Camel feed for racing, breeding, growth, the show ring and daily care. Speak with our nutrition team.",
+   "seoTitle": "Camel feed UAE | Zabeel Feed",
+   "seoDesc": "Camel feed for racing, breeding, growth, the show ring and daily care. Explore the Zabeel Feed range in the UAE."
+  },
+  "Livestock": {
+   "intro": "Cattle feed for dairy and beef herds, with livestock feed for calves, sheep and goats. Speak with our nutrition team.",
+   "seoTitle": "Cattle feed UAE | Zabeel Feed",
+   "seoDesc": "Cattle feed for dairy and beef herds, plus livestock feed for calves, sheep and goats. Explore the Zabeel Feed range."
+  },
+  "Birds": {
+   "intro": "Bird feed for houbara, quail and other farmed birds, alongside pigeon feed. Speak with our nutrition team.",
+   "seoTitle": "Bird feed UAE | Zabeel Feed",
+   "seoDesc": "Bird feed for houbara, quail and other farmed birds, alongside pigeon feed. Explore the Zabeel Feed range."
+  },
+  "Exotics": {
+   "intro": "Zoo animal feed for the species in your care, whether at a zoo, safari park or private facility. Speak with our nutrition team.",
+   "seoTitle": "Zoo animal feed UAE | Zabeel Feed",
+   "seoDesc": "Zoo animal feed for zoos, safari parks and private collections. Explore the Zabeel Feed range in the UAE."
+  },
+  "Poultry": {
+   "intro": "Chicken feed for broilers and laying hens, with poultry feed for ducks. Speak with our nutrition team.",
+   "seoTitle": "Chicken feed UAE | Zabeel Feed",
+   "seoDesc": "Chicken feed for broilers and laying hens, with poultry feed for ducks. Explore the Zabeel Feed range."
+  },
+  "Supplements": {
+   "intro": "Animal feed supplements include electrolytes, salts, oils and vitamins. Speak with our nutrition team.",
+   "seoTitle": "Animal feed supplements UAE | Zabeel Feed",
+   "seoDesc": "Animal feed supplements from Zabeel Feed in the UAE, including electrolytes, salts, oils and vitamins."
+  },
+  "Fibres": {
+   "intro": "Forages and fibres include hay bales, chaff, pellets and fibre mixes. Speak with our nutrition team.",
+   "seoTitle": "Animal feed fibres | Forages and fibres | Zabeel Feed",
+   "seoDesc": "Forages and fibres from Zabeel Feed, including hay bales, chaff, pellets and fibre mixes."
+  },
+  "Cereals": {
+   "intro": "Cereals and grains include barley, maize, oats and wheat bran. Speak with our nutrition team.",
+   "seoTitle": "Animal feed cereals | Cereals and grains | Zabeel Feed",
+   "seoDesc": "Cereals and grains from Zabeel Feed, including barley, maize, oats and wheat bran."
+  }
+ },
+ "subcategories": {
+  "Horses|Flat racing": {
+   "intro": "Explore racehorse feed for horses in training, with mixes to choose around workload and daily routine.",
+   "seoTitle": "Racehorse feed | Zabeel Feed"
+  },
+  "Horses|Endurance": {
+   "intro": "Browse endurance horse feed for training and competition. Speak with our nutrition team.",
+   "seoTitle": "Endurance horse feed | Zabeel Feed"
+  },
+  "Horses|Show jumping": {
+   "intro": "Explore show jumping horse feed for training and competition, with options to fit your horse’s workload and feeding routine.",
+   "seoTitle": "Show jumping horse feed | Zabeel Feed"
+  },
+  "Horses|Dressage": {
+   "intro": "Browse dressage horse feed for training and daily care, with options for different workloads.",
+   "seoTitle": "Dressage horse feed | Zabeel Feed"
+  },
+  "Horses|Polo": {
+   "intro": "Explore polo pony feed for training and match days, with help choosing for each horse’s workload and routine.",
+   "seoTitle": "Polo pony feed | Zabeel Feed"
+  },
+  "Horses|Broodmares": {
+   "intro": "Browse broodmare feed for your breeding programme, with guidance on choosing for pregnancy and feeding after foaling.",
+   "seoTitle": "Broodmare feed | Zabeel Feed"
+  },
+  "Horses|Stallions": {
+   "intro": "Explore stallion feed for your breeding programme, with options to consider around daily activity and body condition.",
+   "seoTitle": "Stallion feed | Zabeel Feed"
+  },
+  "Horses|Foals / youngstock": {
+   "intro": "Browse foal feed for growing horses, with guidance on choosing a feed for weaning and the stages that follow.",
+   "seoTitle": "Foal feed | Zabeel Feed"
+  },
+  "Horses|Leisure / light work": {
+   "intro": "Explore leisure horse feed for light work and daily care.",
+   "seoTitle": "Leisure horse feed | Zabeel Feed"
+  },
+  "Horses|General purpose": {
+   "intro": "Browse horse pellets and daily feed mixes, with help choosing for your horse’s workload and feeding programme.",
+   "seoTitle": "Horse pellets | Zabeel Feed"
+  },
+  "Horses|Senior horses": {
+   "intro": "Explore senior horse feed for older horses, with guidance on choosing for their activity, body condition and daily feeding routine.",
+   "seoTitle": "Senior horse feed | Zabeel Feed"
+  },
+  "Horses|Low starch / digestive care": {
+   "intro": "Browse low starch horse feed for your feeding programme, with product details to help you compare the available mixes.",
+   "seoTitle": "Low starch horse feed | Zabeel Feed"
+  },
+  "Horses|Weight gain / conditioning": {
+   "intro": "For weight gain horse feed, speak with our nutrition team about a custom formulation.",
+   "seoTitle": "Weight gain horse feed | Zabeel Feed"
+  },
+  "Horses|Arabian horse show / beauty": {
+   "intro": "Explore Arabian horse show feed for show preparation, with guidance on choosing for your horse’s condition and routine.",
+   "seoTitle": "Arabian horse show feed | Zabeel Feed"
+  },
+  "Camels|Racing camels": {
+   "intro": "Browse racing camel feed for your training programme, with options to consider around workload and daily feeding.",
+   "seoTitle": "Racing camel feed | Zabeel Feed"
+  },
+  "Camels|Endurance camels": {
+   "intro": "For endurance camel feed, speak with our nutrition team about a custom formulation.",
+   "seoTitle": "Endurance camel feed | Zabeel Feed"
+  },
+  "Camels|Lactating females": {
+   "intro": "For feed for milking camels, speak with our nutrition team about a custom formulation.",
+   "seoTitle": "Feed for milking camels | Zabeel Feed"
+  },
+  "Camels|Breeding camels": {
+   "intro": "Explore camel breeding feed for breeding herds and their daily care.",
+   "seoTitle": "Camel breeding feed | Zabeel Feed"
+  },
+  "Camels|Maintenance feed": {
+   "intro": "Browse daily camel feed for your camel’s routine, with options to consider around activity and body condition.",
+   "seoTitle": "Daily camel feed | Zabeel Feed"
+  },
+  "Camels|Growth (young camels)": {
+   "intro": "Explore young camel feed for growing animals, with guidance on choosing for their stage of growth and daily routine.",
+   "seoTitle": "Young camel feed | Zabeel Feed"
+  },
+  "Camels|Camel beauty feed": {
+   "intro": "Browse camel beauty feed for show preparation, with help choosing for your camel’s condition and feeding programme.",
+   "seoTitle": "Camel beauty feed | Zabeel Feed"
+  },
+  "Camels|Senior camels": {
+   "intro": "Explore senior camel feed for older animals, with guidance on choosing for their activity and daily feeding needs.",
+   "seoTitle": "Senior camel feed | Zabeel Feed"
+  },
+  "Livestock|Dairy cattle": {
+   "intro": "Browse dairy cattle feed for your herd’s feeding programme, with guidance on choosing for the milking stage and daily routine.",
+   "seoTitle": "Dairy cattle feed | Zabeel Feed"
+  },
+  "Livestock|Beef cattle": {
+   "intro": "For beef cattle feed, speak with our nutrition team about a custom formulation.",
+   "seoTitle": "Beef cattle feed | Zabeel Feed"
+  },
+  "Livestock|Calves": {
+   "intro": "Explore calf starter feed for young calves, with guidance on choosing for early feeding and the move towards weaning.",
+   "seoTitle": "Calf starter feed | Zabeel Feed"
+  },
+  "Livestock|Sheep & goats — growth": {
+   "intro": "Browse goat feed pellets and feeds for growing sheep, with help choosing for your animals’ growth stage and daily routine.",
+   "seoTitle": "Goat feed pellets | Zabeel Feed"
+  },
+  "Livestock|Sheep & goats — breeding": {
+   "intro": "Explore goat breeding feed and feeds for breeding sheep, with guidance on choosing for your flock’s stage and feeding programme.",
+   "seoTitle": "Goat breeding feed | Zabeel Feed"
+  },
+  "Livestock|Sheep & goats — maintenance": {
+   "intro": "Browse goat feed and sheep feed for daily maintenance, with options to fit your flock’s routine.",
+   "seoTitle": "Goat feed | Zabeel Feed"
+  },
+  "Livestock|Milk yield optimisation": {
+   "intro": "Speak with our nutrition team about feed for lactating cattle and goats at different stages of production.",
+   "seoTitle": "Feed for lactating cattle and goats | Zabeel Feed"
+  },
+  "Livestock|Weight gain": {
+   "intro": "Explore livestock fattening feed for your flock, with guidance on choosing for growing sheep and goats.",
+   "seoTitle": "Livestock fattening feed | Zabeel Feed"
+  },
+  "Birds|Houbara": {
+   "intro": "Browse houbara feed for birds in your care, with options to consider for your breeding or conservation programme.",
+   "seoTitle": "Houbara feed | Zabeel Feed"
+  },
+  "Birds|Gamebirds": {
+   "intro": "Explore gamebird feed for your flock, with help choosing for the birds you raise and their stage of growth.",
+   "seoTitle": "Gamebird feed | Zabeel Feed"
+  },
+  "Birds|Flamingo": {
+   "intro": "Browse flamingo feed for birds in your care, with guidance on fitting it into your zoo or collection’s feeding programme.",
+   "seoTitle": "Flamingo feed | Zabeel Feed"
+  },
+  "Birds|Ostrich": {
+   "intro": "Explore ostrich feed for your flock, with guidance on choosing for daily feeding and your farm’s requirements.",
+   "seoTitle": "Ostrich feed | Zabeel Feed"
+  },
+  "Birds|Pigeon": {
+   "intro": "Browse pigeon feed for breeding, growth and daily care, with options to fit your loft’s feeding programme.",
+   "seoTitle": "Pigeon feed | Zabeel Feed"
+  },
+  "Birds|Quail": {
+   "intro": "Explore quail feed for different stages, from starter feeds for growing birds to layer feeds for laying quail.",
+   "seoTitle": "Quail feed | Zabeel Feed"
+  },
+  "Birds|Wildlife conservation": {
+   "intro": "Browse conservation bird feed for the species in your care, with guidance on choosing for your programme’s feeding requirements.",
+   "seoTitle": "Conservation bird feed | Zabeel Feed"
+  },
+  "Birds|Farmed birds": {
+   "intro": "Explore farmed bird feed for birds at different stages of growth. Speak with our nutrition team.",
+   "seoTitle": "Farmed bird feed | Zabeel Feed"
+  },
+  "Exotics|Giraffe": {
+   "intro": "Explore giraffe feed, including browser feed for animals in your care. Speak with our nutrition team.",
+   "seoTitle": "Giraffe feed | Zabeel Feed"
+  },
+  "Exotics|Gazelle": {
+   "intro": "Browse gazelle feed, including pellets and bran mixes, with help choosing for the animals in your care.",
+   "seoTitle": "Gazelle feed | Zabeel Feed"
+  },
+  "Exotics|Elephant": {
+   "intro": "Speak with our nutrition team about elephant feed and the needs of your collection.",
+   "seoTitle": "Elephant feed | Zabeel Feed"
+  },
+  "Poultry|Broiler (growth)": {
+   "intro": "Explore broiler feed for growing chickens, with options to fit your flock’s stage and daily feeding programme.",
+   "seoTitle": "Broiler feed | Zabeel Feed"
+  },
+  "Poultry|Layer (egg production)": {
+   "intro": "Browse layer feed for laying hens, with options to fit your flock’s egg production stage and daily routine.",
+   "seoTitle": "Layer feed | Zabeel Feed"
+  },
+  "Poultry|Duck": {
+   "intro": "Explore duck feed for the birds you raise, with help choosing for your flock’s stage and feeding programme.",
+   "seoTitle": "Duck feed | Zabeel Feed"
+  },
+  "Poultry|Starter": {
+   "intro": "For chick starter feed, speak with our nutrition team about a custom formulation.",
+   "seoTitle": "Chick starter feed | Zabeel Feed"
+  },
+  "Poultry|Grower": {
+   "intro": "For poultry grower feed, speak with our nutrition team about a custom formulation.",
+   "seoTitle": "Poultry grower feed | Zabeel Feed"
+  },
+  "Poultry|Finisher": {
+   "intro": "Browse broiler finisher feed for the final growing stage, with guidance on choosing for your flock’s feeding programme.",
+   "seoTitle": "Broiler finisher feed | Zabeel Feed"
+  },
+  "Supplements|Electrolytes": {
+   "intro": "Browse horse electrolytes and products for camels, with product labels to guide your choice and use.",
+   "seoTitle": "Horse electrolytes | Zabeel Feed"
+  },
+  "Supplements|Energy oils": {
+   "intro": "Explore horse oil options, including corn and olive oils, with product details to guide your choice for your feeding programme.",
+   "seoTitle": "Horse oil | Zabeel Feed"
+  },
+  "Supplements|Digestive support": {
+   "intro": "Browse horse digestive supplement options. Compare intended use and directions on the product labels.",
+   "seoTitle": "Horse digestive supplement | Zabeel Feed"
+  },
+  "Supplements|Immunity boosters": {
+   "intro": "Browse horse immune supplement options. Check each product’s intended use and directions before choosing.",
+   "seoTitle": "Horse immune supplement | Zabeel Feed"
+  },
+  "Supplements|Minerals & vitamins": {
+   "intro": "Browse horse vitamins and mineral products, with product labels to guide your choice and use alongside the daily ration.",
+   "seoTitle": "Horse vitamins | Zabeel Feed"
+  },
+  "Supplements|Muscle, joint, hoof & coat": {
+   "intro": "Browse horse joint supplement options alongside products for muscle, hoof and coat care. Check the product labels for intended use.",
+   "seoTitle": "Horse joint supplement | Zabeel Feed"
+  },
+  "Supplements|Bone health": {
+   "intro": "Browse horse bone supplement options. Check each product’s composition and directions before choosing.",
+   "seoTitle": "Horse bone supplement | Zabeel Feed"
+  },
+  "Supplements|Therapeutics": {
+   "intro": "Explore equine veterinary products in the UAE, including injectables. Use under veterinary advice.",
+   "seoTitle": "Equine veterinary products UAE | Zabeel Feed"
+  },
+  "Supplements|Horse supplements": {
+   "intro": "Browse horse supplements, including electrolytes, oils and vitamins. Check the product labels for intended use.",
+   "seoTitle": "Horse supplements UAE | Zabeel Feed"
+  },
+  "Supplements|Camel supplements": {
+   "intro": "Browse camel supplements and check the product labels for intended use.",
+   "seoTitle": "Camel supplements | Zabeel Feed"
+  },
+  "Supplements|Zabeel Essentials": {
+   "intro": "Explore Zabeel Essentials, including honey, corn oil and olive oil, with product details to guide your choice and use.",
+   "seoTitle": "Zabeel Essentials | Zabeel Feed"
+  },
+  "Fibres|Alfalfa hay": {
+   "intro": "Browse alfalfa hay for your animals’ daily ration. Speak with our nutrition team.",
+   "seoTitle": "Alfalfa hay UAE | Zabeel Feed"
+  },
+  "Fibres|Timothy hay": {
+   "intro": "Explore Timothy hay for your horse’s feeding programme, with product details to help you compare the available options.",
+   "seoTitle": "Timothy hay UAE | Zabeel Feed"
+  },
+  "Fibres|Oaten, Rhodes & Crau hay": {
+   "intro": "Browse Rhodes grass hay alongside oaten and Crau hay, with guidance on choosing for your animals and feeding programme.",
+   "seoTitle": "Rhodes grass UAE | Zabeel Feed"
+  },
+  "Fibres|Chaff products": {
+   "intro": "Explore horse chaff, including chopped alfalfa and Timothy hay, with options to fit your feeding programme.",
+   "seoTitle": "Horse chaff UAE | Zabeel Feed"
+  },
+  "Fibres|High-fibre mixes": {
+   "intro": "Browse high fibre horse feed and mixes, with guidance on choosing for your horse’s workload and daily ration.",
+   "seoTitle": "High fibre horse feed UAE | Zabeel Feed"
+  },
+  "Cereals|Oats": {
+   "intro": "Explore oats for horses. Speak with our nutrition team about their place in the daily ration.",
+   "seoTitle": "Oats for horses UAE | Zabeel Feed"
+  },
+  "Cereals|Barley": {
+   "intro": "Browse feed barley. Speak with our nutrition team about its place in the daily ration.",
+   "seoTitle": "Feed barley UAE | Zabeel Feed"
+  },
+  "Cereals|Corn": {
+   "intro": "Explore maize for animal feed. Speak with our nutrition team to confirm the form supplied.",
+   "seoTitle": "Maize for animal feed UAE | Zabeel Feed"
+  },
+  "Cereals|Bran mixes": {
+   "intro": "Browse wheat bran. Speak with our nutrition team about its place in the daily ration.",
+   "seoTitle": "Wheat bran UAE | Zabeel Feed"
+  }
+ },
+ "goals": {
+  "Goals landing page intro": {
+   "blurb": "Browse animal feed by goal, from racing and endurance to breeding, the show ring and daily care. Speak with our nutrition team."
+  },
+  "Performance": {
+   "blurb": "Explore high performance horse feed for training and competition."
+  },
+  "Breeding": {
+   "blurb": "Explore breeding feed for animals at different stages of your programme."
+  },
+  "Maintenance": {
+   "blurb": "Balanced daily animal feed for animals at maintenance."
+  },
+  "Recovery": {
+   "blurb": "Explore horse recovery supplements with guidance on product labels and use."
+  },
+  "Beauty / show": {
+   "blurb": "Explore show conditioning feed for horses and camels preparing for competitions."
+  },
+  "Young / starter": {
+   "blurb": "Browse starter feed for young animals, including foals, calves and camels."
+  },
+  "Adult": {
+   "blurb": "Explore complete feed for adult animals, with guidance on choosing."
+  },
+  "Senior": {
+   "blurb": "Browse feed for older animals, with help choosing for daily care."
+  },
+  "Featured feeds": {
+   "blurb": "Explore our featured feeds for horses and camels."
+  },
+  "Vet recommended": {
+   "blurb": ""
+  },
+  "Trainer approved": {
+   "blurb": ""
+  },
+  "Desert climate nutrition": {
+   "blurb": "Summer feeding for horses in the UAE, with product guidance."
+  },
+  "SEO:Shop by Goal": {
+   "seoTitle": "Animal feed by goal | Zabeel Feed"
+  },
+  "SEO:SG1 — high performance horse feed": {
+   "seoTitle": "High performance horse feed | Zabeel Feed"
+  },
+  "SEO:SG2 — breeding feed for animals": {
+   "seoTitle": "Breeding feed for animals | Zabeel Feed"
+  },
+  "SEO:SG3 — balanced daily animal feed": {
+   "seoTitle": "Balanced daily animal feed | Zabeel Feed"
+  },
+  "SEO:SG4 — horse recovery supplements": {
+   "seoTitle": "Horse recovery supplements | Zabeel Feed"
+  },
+  "SEO:SG5 — show conditioning feed": {
+   "seoTitle": "Show conditioning feed | Zabeel Feed"
+  },
+  "SEO:SG6 — starter feed for young animals": {
+   "seoTitle": "Starter feed for young animals | Zabeel Feed"
+  },
+  "SEO:SG7 — complete feed for adult animals": {
+   "seoTitle": "Complete feed for adult animals | Zabeel Feed"
+  },
+  "SEO:SG8 — feed for older animals": {
+   "seoTitle": "Feed for older animals | Zabeel Feed"
+  },
+  "SEO:SG9 — Featured feeds": {
+   "seoTitle": "Featured feeds | Zabeel Feed"
+  },
+  "SEO:SG12 — summer feeding for horses UAE": {
+   "seoTitle": "Summer feeding for horses UAE | Zabeel Feed"
+  }
+ },
+ "products": {
+  "Bullet": {
+   "lede": "Bullet horse feed is a racehorse mix built around steam-cooked grains, with added amino acids and fibre ingredients for a training ration.",
+   "benefits": [
+    "Steam-cooked and rolled grains",
+    "Added amino acids, including lysine and methionine",
+    "Includes alfalfa and soya hull pellets"
+   ],
+   "description": "Bullet horse feed combines steam-cooked barley and oat flakes with alfalfa pellets and soya hull pellets. The formula includes added amino acids, with lysine, threonine and methionine listed among its ingredients. Vitamins, minerals, biotin and natural vitamin E are also included. Developed as a racehorse mix, it gives owners and trainers a grain-based option to consider for their training programme. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Bullet horse feed | Steam-cooked grains",
+   "seoDesc": "Bullet horse feed is a racehorse mix built around steam-cooked grains, with added amino acids and fibre ingredients for a training ration."
+  },
+  "CH-ALF-M": {
+   "lede": "CH-ALF-M horse feed combines cut wheaten chaff and alfalfa pellets, lightly coated with molasses, for a fibre-based addition to your horse’s feeding programme.",
+   "benefits": [
+    "Precision-cut wheaten chaff",
+    "Includes alfalfa pellets",
+    "Lightly coated with molasses"
+   ],
+   "description": "CH-ALF-M horse feed brings together two forage ingredients in one mix: cut wheaten chaff and alfalfa pellets. A light coating of molasses completes the blend. It is a chaff-based product for owners looking at fibre ingredients within a wider feeding programme. It belongs to the roughage range and is supplied ready to feed. It comes in a 15kg pack. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "15kg"
+   ],
+   "seoTitle": "CH-ALF-M horse feed | Chaff and alfalfa",
+   "seoDesc": "CH-ALF-M horse feed. Precision-cut wheaten chaff. Ask Zabeel Feed for product and feeding guidance."
+  },
+  "CH-G-M": {
+   "lede": "CH-G-M horse feed is cut wheaten chaff with garlic powder and a light molasses coating, giving owners a distinct chaff option for their feeding programme.",
+   "benefits": [
+    "Precision-cut wheaten chaff",
+    "Contains garlic powder",
+    "Lightly coated with molasses"
+   ],
+   "description": "CH-G-M horse feed combines cut wheaten chaff with garlic powder and a light coating of molasses. The chaff format distinguishes it from the pelleted and grain-based feeds in the range. It belongs to the roughage range and is supplied ready to feed. For owners comparing chaff mixes, its wheaten base and garlic ingredient provide a clear point of difference. It is available in a 10kg pack. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "10kg"
+   ],
+   "seoTitle": "CH-G-M horse feed | Chaff with garlic",
+   "seoDesc": "CH-G-M horse feed is cut wheaten chaff with garlic powder and a light molasses coating, giving owners a distinct chaff option for their feeding programme."
+  },
+  "Equine Super Pellets": {
+   "lede": "Equine Super Pellets is a high-energy pelleted horse feed, combining a wheat-bran and barley base with added vitamins, minerals and amino acids.",
+   "benefits": [
+    "High-energy pelleted format",
+    "Contains wheat bran and barley",
+    "Added lysine and methionine"
+   ],
+   "description": "Equine Super Pellets is a high-energy horse feed in pellet form. Its listed ingredients include wheat bran and barley, with added vitamins, minerals, lysine and methionine. The feed material is ground and pelleted under controlled conditions. It can be considered for feeding programmes from maintenance through to heavier work, with the horse’s workload guiding the ration. It is supplied in a 20kg pack. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Equine Super Pellets | Pelleted format",
+   "seoDesc": "Equine Super Pellets is a high-energy pelleted horse feed, combining a wheat-bran and barley base with added vitamins, minerals and amino acids."
+  },
+  "The Champion Mix": {
+   "lede": "The Champion Mix horse feed is a complete, nutrient-dense mix for horses across disciplines, combining processed grains, fibre ingredients, vitamins and minerals.",
+   "benefits": [
+    "Complete feed for horses across disciplines",
+    "Steam-cooked and rolled grains",
+    "Includes added amino acids"
+   ],
+   "description": "The Champion Mix horse feed is a complete mix described by Zabeel Feed as suitable across disciplines and ages. It combines barley and oats with alfalfa pellets, soya hulls, maize and oaten hay. Its grain ingredients are steam-cooked and rolled. The formulation also includes vitamins, minerals and added amino acids. For owners managing horses with different routines, it is a broadly positioned option within the range, supplied in a 25kg pack. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "25kg"
+   ],
+   "seoTitle": "The Champion Mix horse feed | Complete mix",
+   "seoDesc": "The Champion Mix horse feed. Complete feed for horses across disciplines. Ask Zabeel Feed for product and feeding guidance."
+  },
+  "Wean Pellets": {
+   "lede": "Zabeel Wean Pellets is a concentrated horse feed for growing foals and youngstock, bringing protein, energy, fibre, vitamins and minerals into a pelleted ration.",
+   "benefits": [
+    "Formulated for young growing horses",
+    "Contains protein and digestible fibre sources",
+    "Includes chelated trace minerals"
+   ],
+   "description": "Zabeel Wean Pellets is formulated for young growing horses. It is intended for foals, weanlings, yearlings and horses in sales preparation. Its ingredients include oats, lupins, alfalfa, barley and soybean meal, together with vitamins and minerals. The formula combines protein sources with digestible fibre and includes chelated trace minerals. This gives breeders a feed to consider as the young horse’s stage and feeding needs change. It is supplied in a 25kg pack. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "25kg"
+   ],
+   "seoTitle": "Zabeel Wean Pellets | Growing horses",
+   "seoDesc": "Zabeel Wean Pellets horse feed. Formulated for young growing horses. Contact Zabeel Feed for product and feeding guidance."
+  },
+  "Zabeel 365": {
+   "lede": "Zabeel 365 horse feed is a complete feed for maintenance and light work, with grains, fibre ingredients, vitamins and minerals for the daily feeding routine.",
+   "benefits": [
+    "Complete feed for maintenance and light work",
+    "Fortified with vitamins and minerals",
+    "Formulated for year-round use"
+   ],
+   "description": "Zabeel 365 horse feed is intended for horses at maintenance or in light work. The mix includes barley, oats and maize, alongside wheat bran and alfalfa pellets. Soybean meal, vitamins and minerals are also listed in the formula. It is a complete feed intended for use throughout the year. It is an option for owners whose horses need a feed suited to daily care. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Zabeel 365 horse feed | Daily care",
+   "seoDesc": "Zabeel 365 horse feed. Complete feed for maintenance and light work. Ask Zabeel Feed for product and feeding guidance."
+  },
+  "Zabeel Eco-Gut": {
+   "lede": "Zabeel Eco-Gut is a coarse-textured horse feed with fermentable fibre sources and low starch and sugar, for owners reviewing the fibre content of their horse’s ration.",
+   "benefits": [
+    "Coarse-textured feed format",
+    "Low in starch and sugar",
+    "Includes fermentable fibre sources"
+   ],
+   "description": "Zabeel Eco-Gut is a coarse-textured mix built around fibre ingredients. Wheaten chaff, wheat bran, alfalfa pellets, lucerne chaff and sugar beet shreds appear in its ingredient list. The mix is low in starch and sugar, with fermentable fibres providing most of its calories. Natural vitamin E is also listed. It offers owners a fibre-focused option to discuss when reviewing the balance of their horse’s daily ration. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Zabeel Eco-Gut horse feed | Fibre mix",
+   "seoDesc": "Zabeel Eco-Gut horse feed. Coarse-textured feed format. Contact Zabeel Feed for product and feeding guidance."
+  },
+  "Zabeel Endurance": {
+   "lede": "Zabeel Endurance horse feed combines fermentable fibre and fat sources for endurance horses, giving owners an option built around the demands of endurance work.",
+   "benefits": [
+    "Formulated for endurance horses",
+    "Includes sugar beet fibre",
+    "Contains added vitamin E"
+   ],
+   "description": "Zabeel Endurance horse feed is formulated for endurance horses, using fermentable fibres and fat sources as part of its energy supply. The ingredients include rice bran, lucerne chaff, sugar beet shreds and vegetable oil, alongside oats and barley. It has reduced starch content and includes added vitamin E and live yeast culture. It is supplied in a 20kg pack for owners reviewing the feed component of an endurance training programme. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Zabeel Endurance horse feed | Fibre and fat",
+   "seoDesc": "Zabeel Endurance horse feed. Formulated for endurance horses. Ask Zabeel Feed for product and feeding guidance."
+  },
+  "Zabeel GP": {
+   "lede": "Zabeel GP horse feed is a high-fibre mix for horses in light work, combining grains and fibre ingredients with added vitamins and minerals.",
+   "benefits": [
+    "Formulated for horses in light work",
+    "Includes sugar beet shreds and alfalfa",
+    "Fortified with vitamins and minerals"
+   ],
+   "description": "Zabeel GP horse feed is a high-fibre formula for horses in light work. It combines barley and oats with alfalfa pellets, wheaten chaff, wheat bran and sugar beet shreds. The ingredient list also includes lupins, vitamins and minerals. These different feed components make it an option for owners considering a mix for a lighter workload. It is supplied in a 20kg pack, with the feeding amount determined by bodyweight and level of activity. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Zabeel GP horse feed | Light work",
+   "seoDesc": "Zabeel GP horse feed is a high-fibre mix for horses in light work, combining grains and fibre ingredients with added vitamins and minerals."
+  },
+  "Zabeel GP Light": {
+   "lede": "Zabeel GP Light is an oat-free, high-fibre horse feed for horses and ponies at rest or in light to medium work.",
+   "benefits": [
+    "Oat-free formulation",
+    "High in fibre and low in energy",
+    "For rest or light to medium work"
+   ],
+   "description": "Zabeel GP Light is a high-fibre, low-energy mix for horses and ponies at rest or in light to medium work. The formula is oat-free and includes barley, alfalfa pellets, wheaten chaff, wheat bran and sugar beet shreds. Vitamins and minerals are included in the mix. It gives owners an option when an oat-free ration is required. It is supplied in a 25kg pack. Workload and the rest of the ration remain central to choosing it. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "25kg"
+   ],
+   "seoTitle": "Zabeel GP Light horse feed | Oat-free mix",
+   "seoDesc": "Zabeel GP Light is an oat-free, high-fibre horse feed for horses and ponies at rest or in light to medium work."
+  },
+  "Zabeel Low Starch": {
+   "lede": "Zabeel Low Starch is a high-fibre horse feed using fat and fermentable fibre sources, for owners reviewing starch intake with their nutrition adviser.",
+   "benefits": [
+    "High-fibre formulation",
+    "Uses fat and fermentable fibre sources",
+    "Includes vitamins and minerals"
+   ],
+   "description": "Zabeel Low Starch is a high-fibre mix using fat and fermentable fibres as energy sources. Its ingredients include sugar beet shreds, wheaten chaff, rice bran, alfalfa pellets and vegetable oil. Vitamins, minerals and natural fibre ingredients form part of the formula. The product is supplied in a 23kg pack. Owners considering a change in starch intake can discuss this feed with their nutrition adviser as part of a review of the horse’s full daily ration. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "23kg"
+   ],
+   "seoTitle": "Zabeel Low Starch horse feed | High fibre",
+   "seoDesc": "Zabeel Low Starch is a high-fibre horse feed using fat and fermentable fibre sources, for owners reviewing starch intake with their nutrition adviser."
+  },
+  "Zabeel Race Light": {
+   "lede": "Zabeel Race Light is a nutrient-dense horse feed for racehorses in light or moderate work, combining grains, fibre ingredients, vitamins and minerals.",
+   "benefits": [
+    "Designed for light or moderate racehorse work",
+    "Includes alfalfa and sugar beet fibre",
+    "Fortified with vitamins and minerals"
+   ],
+   "description": "Zabeel Race Light is positioned for racehorses in light or moderate work. The formula combines oats, barley and maize with sugar beet shreds, alfalfa pellets and wheaten chaff. Lupins, vegetable oil, vitamins and minerals also appear in the ingredient list. Its protein sources and fibre ingredients distinguish it as a mixed-feed option within the racing range. It is supplied in a 20kg pack, with feeding guidance organised by bodyweight and level of work. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Zabeel Race Light horse feed | Light work",
+   "seoDesc": "Zabeel Race Light is a nutrient-dense horse feed for racehorses in light or moderate work, combining grains, fibre ingredients, vitamins and minerals."
+  },
+  "Zabeel Race Mix": {
+   "lede": "Zabeel Race Mix is a high-energy horse feed for racing Thoroughbreds, combining grains, fat sources and protein ingredients for a racing ration.",
+   "benefits": [
+    "Formulated for racing Thoroughbreds",
+    "High-energy mix with added fat sources",
+    "Includes soybean meal and lupins"
+   ],
+   "description": "Zabeel Race Mix is a high-energy feed developed for racing Thoroughbreds. Oats, barley and maize form part of the grain blend, while rice bran and vegetable oil contribute fat sources. Soybean meal and lupins are included as protein ingredients. The formulation also contains vitamins and minerals. For trainers comparing the racing range, this feed is positioned around the requirements of a racing workload. It comes in a 20kg pack. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Zabeel Race Mix horse feed | Racing energy",
+   "seoDesc": "Zabeel Race Mix is a high-energy horse feed for racing Thoroughbreds, combining grains, fat sources and protein ingredients for a racing ration."
+  },
+  "Zabeel Stud": {
+   "lede": "Zabeel Stud feed is an all-round horse mix for broodmares, stallions and foals, bringing grains, protein sources, vitamins and minerals into the breeding programme.",
+   "benefits": [
+    "For broodmares, stallions and foals",
+    "Includes alfalfa and protein sources",
+    "Contains added lysine"
+   ],
+   "description": "Zabeel Stud feed is formulated for broodmares, stallions and foals. Its ingredients include oats, barley, alfalfa pellets and lupins, with added vegetable oil, vitamins, minerals and lysine. Its feeding guidance distinguishes mares, stallions and nursing foals. That makes the animal’s breeding stage and age important when reviewing the ration. The mix is supplied in a 20kg pack and is intended as part of a planned stud feeding programme. Ask our team to review the feeding directions with you and consider this product alongside the rest of your horse’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Zabeel Stud feed horse feed | Breeding mix",
+   "seoDesc": "Zabeel Stud feed horse feed. For broodmares, stallions and foals. Contact Zabeel Feed for product and feeding guidance."
+  },
+  "Camel B-Mix": {
+   "lede": "Camel B-Mix is a feed for breeding camels, combining grains, protein ingredients, vitamins and minerals for use in a planned breeding ration.",
+   "benefits": [
+    "Formulated for breeding camels",
+    "Includes soybean meal and lupins",
+    "Contains vitamins and minerals"
+   ],
+   "description": "Camel B-Mix is formulated for breeding camels. It combines barley, oats and sorghum with wheaten chaff, lupins and soybean meal. Vitamins, minerals and vegetable oil are also included in the ingredient list. It belongs to the breeding range and can also be considered for growing or working males. It is supplied in a 20kg pack. Breeding stage and the rest of the ration are important considerations when choosing it. Ask our team to review the feeding directions with you and consider this product alongside the rest of your camel’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Camel B-Mix | Breeding camels",
+   "seoDesc": "Camel B-Mix is a feed for breeding camels, combining grains, protein ingredients, vitamins and minerals for use in a planned breeding ration."
+  },
+  "Camel Daily Mix": {
+   "lede": "Camel Daily Mix is a wheat-bran-based concentrate for camels, combining grains with added vitamins and minerals for a planned daily ration.",
+   "benefits": [
+    "Wheat-bran-based concentrate",
+    "Contains added vitamins and minerals",
+    "For daily feeding programmes"
+   ],
+   "description": "Camel Daily Mix is a high-protein concentrate built around wheat bran and grains. Its listed ingredients are wheat bran, barley, limestone, vitamins and minerals. It can be considered for camels at rest, in light work, racing and working. This makes the camel’s activity level an important part of deciding how it fits the ration. It is supplied in a 25kg pack and is a concentrate to consider alongside the wider feeding programme. Ask our team to review the feeding directions with you and consider this product alongside the rest of your camel’s ration.",
+   "packs": [
+    "25kg"
+   ],
+   "seoTitle": "Camel Daily Mix | Daily concentrate",
+   "seoDesc": "Camel Daily Mix is a wheat-bran-based concentrate for camels, combining grains with added vitamins and minerals for a planned daily ration."
+  },
+  "Camel G-Mix": {
+   "lede": "Camel G-Mix is a nutrient-dense feed for young camels aged 6–18 months, combining grains, protein ingredients, vitamins and minerals for their growth-stage ration.",
+   "benefits": [
+    "Formulated for young camels aged 6–18 months",
+    "Includes protein sources and amino acids",
+    "Contains vitamins and trace minerals"
+   ],
+   "description": "Camel G-Mix is formulated for young camels aged 6–18 months. The mix includes barley, oats and sorghum, alongside lupins, soybean meal, wheaten chaff and sugar beet shreds. Vegetable oil, vitamins and minerals also appear in the formula. Its place in the range centres on the feeding needs of the growing camel. It comes in a 20kg pack, with feeding guidance specific to this age group. Ask our team to review the feeding directions with you and consider this product alongside the rest of your camel’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Camel G-Mix | Young camels",
+   "seoDesc": "Camel G-Mix camel feed. Formulated for young camels aged 6–18 months. Contact Zabeel Feed for product and feeding guidance."
+  },
+  "Camel M-Mix": {
+   "lede": "Camel M-Mix is a camel feed for beauty and show preparation, with vitamins, minerals and linseed as part of its formulation.",
+   "benefits": [
+    "Formulated for camel beauty competitions",
+    "Contains vitamins and trace minerals",
+    "Includes protected linseed"
+   ],
+   "description": "Camel M-Mix is positioned within the camel beauty range for animals prepared for competition. Its formula includes vitamins, minerals and trace elements. It also contains protected linseed. Its show-focused formulation gives owners a specific option to consider for competition preparation. It is listed in a 20kg pack. Owners can discuss its place in their camel’s feeding programme with the Zabeel Feed team. Ask our team to review the feeding directions with you and consider this product alongside the rest of your camel’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Camel M-Mix | Show preparation",
+   "seoDesc": "Camel M-Mix is a camel feed for beauty and show preparation, with vitamins, minerals and linseed as part of its formulation."
+  },
+  "Camel R-Mix": {
+   "lede": "Camel R-Mix is a cereal blend for camels at rest or in light training, giving owners a grain-based option to discuss within the daily ration.",
+   "benefits": [
+    "Cereal blend for camels",
+    "For rest or light training",
+    "Includes barley, oats, maize and sorghum"
+   ],
+   "description": "Camel R-Mix is a straight cereal blend for camels at rest or in light training. The ingredient list includes barley, oats, maize, sorghum and lupins, with molasses and limestone. This gives it a grain-based profile within the camel range. Discuss your camel’s level of work with our team before deciding where this blend fits. It is supplied in a 20kg pack. Ask our team to review the feeding directions with you and consider this product alongside the rest of your camel’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Camel R-Mix | Cereal blend",
+   "seoDesc": "Camel R-Mix is a cereal blend for camels at rest or in light training, giving owners a grain-based option to discuss within the daily ration."
+  },
+  "Camel S-Mix": {
+   "lede": "Camel S-Mix is a processed cereal blend for camels at rest, in light work or starting training, with barley, oats, maize and sorghum.",
+   "benefits": [
+    "Processed cereal blend",
+    "For rest, light work or early training",
+    "Contains barley, oats, maize and sorghum"
+   ],
+   "description": "Camel S-Mix is a processed cereal blend for camels at rest, in light work or in the first stages of training. Its listed ingredients are barley, oats, maize and sorghum. It offers a cereal-focused option for owners reviewing the grain component of their camel’s daily ration. It is available in a 20kg pack. Owners can discuss how it fits alongside roughage and other parts of their camel’s feeding programme. Ask our team to review the feeding directions with you and consider this product alongside the rest of your camel’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Camel S-Mix | Processed cereals",
+   "seoDesc": "Camel S-Mix is a processed cereal blend for camels at rest, in light work or starting training, with barley, oats, maize and sorghum."
+  },
+  "Camel T-Mix": {
+   "lede": "Camel T-Mix is a feed for racing and training camels, combining grains with vitamins and minerals for a performance feeding programme.",
+   "benefits": [
+    "Formulated for racing and training camels",
+    "Grain-based mix",
+    "Contains vitamins and minerals"
+   ],
+   "description": "Camel T-Mix is formulated for racing and training camels. It is intended for camels in hard work and includes barley, oats and maize, together with vitamins and minerals. It sits within the racing part of the camel range, giving owners a feed to consider around a performance workload. It is supplied in a 20kg pack. The camel’s level of work and the full ration should guide how it is used. Ask our team to review the feeding directions with you and consider this product alongside the rest of your camel’s ration.",
+   "packs": [
+    "20kg"
+   ],
+   "seoTitle": "Camel T-Mix | Racing camels",
+   "seoDesc": "Camel T-Mix is a feed for racing and training camels, combining grains with vitamins and minerals for a performance feeding programme."
+  }
+ }
+}

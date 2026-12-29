@@ -1,0 +1,2744 @@
+[
+  {
+    "id": 3106,
+    "slug": "equusrole-omega-3-6-9",
+    "name": "Equusrole Omega 3-6-9",
+    "price": 0,
+    "regular": 0,
+    "purchasable": false,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "muscle-joint-hoof-and-coat-health"
+    ],
+    "short": "Monounsaturated and polyunsaturated fats are known as Omega oils. There are three types of Omega fatty acids: Omega 3, 6 and 9. We have combined these Omega’s in a well- balanced superior feed supplement. It has tremendous health benefits, such as: preventing coronary heart disease, strokes and promotes healthy nerve activity – giving better vitamin absorption, a healthy immune system and triggers cell development.",
+    "description": "Monounsaturated and polyunsaturated fats are known as Omega oils. There are three types of Omega fatty acids: Omega 3, 6 and 9. We have combined these Omega’s in a well- balanced superior feed supplement. It has tremendous health benefits, such as: preventing coronary heart disease, strokes and promotes healthy nerve activity – giving better vitamin absorption, a healthy immune system and triggers cell development.\nRacehorses also benefit from additional fatty acids as a source of energy. Equusrole Omega 3-6-9 is a powerful and natural supplement of important fatty acids for your horse’s diet.",
+    "images": [
+      "/products/equusrole-omega-3-6-9-0.webp",
+      "/products/equusrole-omega-3-6-9-1.webp",
+      "/products/equusrole-omega-3-6-9-2.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 2778,
+    "slug": "barley",
+    "name": "Barley",
+    "price": 0,
+    "regular": 0,
+    "purchasable": false,
+    "type": "simple",
+    "cats": [
+      "cereals"
+    ],
+    "short": "25kg & 30kg\nPalatable and energy-dense whole and processed premium cereals for animals with high caloric requirements",
+    "description": "",
+    "images": [
+      "/products/barley-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 2773,
+    "slug": "zabeel-wheat-bran",
+    "name": "Zabeel Wheat Bran",
+    "price": 0,
+    "regular": 0,
+    "purchasable": false,
+    "type": "simple",
+    "cats": [
+      "cereals"
+    ],
+    "short": "50kg\nPalatable and energy-dense whole and processed premium cereals for animals with high caloric requirements",
+    "description": "",
+    "images": [
+      "/products/zabeel-wheat-bran-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 2768,
+    "slug": "maize",
+    "name": "Maize",
+    "price": 0,
+    "regular": 0,
+    "purchasable": false,
+    "type": "simple",
+    "cats": [
+      "cereals"
+    ],
+    "short": "20kg\nPalatable and energy-dense whole and processed premium cereals for animals with high caloric requirements",
+    "description": "",
+    "images": [
+      "/products/maize-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 2756,
+    "slug": "oats-premium",
+    "name": "Oats Premium",
+    "price": 0,
+    "regular": 0,
+    "purchasable": false,
+    "type": "simple",
+    "cats": [
+      "cereals"
+    ],
+    "short": "25kg\nPalatable and energy-dense whole and processed premium cereals for animals with high caloric requirements",
+    "description": "",
+    "images": [
+      "/products/oats-premium-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 2723,
+    "slug": "lactanase",
+    "name": "Lactanase",
+    "price": 0,
+    "regular": 0,
+    "purchasable": false,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "muscle-joint-hoof-and-coat-health"
+    ],
+    "short": "25g\nDecreases muscle fatigue through removing lactic acid from muscles",
+    "description": "",
+    "images": [
+      "/products/lactanase-0.webp",
+      "/products/lactanase-1.webp",
+      "/products/lactanase-2.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 2513,
+    "slug": "activ-8",
+    "name": "Activ-8",
+    "price": 1,
+    "regular": 1,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "immune-support",
+      "camel-supplements",
+      "immune-support-2"
+    ],
+    "short": "1kg\nVitamin E Supplement with Nutrient Co-Factors for the nutritional. Support of the Immune System. When the immune system needs nutritional support, supplement with Activ-8™. Active-8™ provides nutritional support to the immune system and is considered to have a role in maintaining optimum immune function in racing horses and those recovering from respiratory viral conditions and lower airway disease.",
+    "description": "",
+    "images": [
+      "/products/activ-8-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 2486,
+    "slug": "cell-salts",
+    "name": "Cell Salts",
+    "price": 152.25,
+    "regular": 152.25,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "electrolytes"
+    ],
+    "short": "5kg\nSodium, Potassium, Chloride and Magnesium Supplement for Horses. Sodium, Potassium, Chloride and Magnesium Supplement for Horses. Cell-Salts™ is aa unique salt mix! It contains higher amounts of potassium, chloride and magnesium compared to many electrolyte replacers, along with sodium, to make up shortfalls in common grain and hay based diets.",
+    "description": "",
+    "images": [
+      "/products/cell-salts-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 2484,
+    "slug": "zabeel-gp-light",
+    "name": "Zabeel GP Light",
+    "price": 91.35,
+    "regular": 91.35,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "flat-racing",
+      "endurance",
+      "show-jumping-dressage-polo",
+      "breeding",
+      "senior"
+    ],
+    "short": "25kg\nZabeel General Purpose Light is a palatable, high fibre, low energy and Oats-free mix. Ideal for horses & ponies at rest or in light to medium work.",
+    "description": "",
+    "images": [
+      "/products/zabeel-gp-light-0.webp",
+      "/products/zabeel-gp-light-1.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 2429,
+    "slug": "selenavite",
+    "name": "Selenavite-E Powder",
+    "price": 0,
+    "regular": 0,
+    "purchasable": false,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "immune-support"
+    ],
+    "short": "4kg\nSource of Vit E and Se",
+    "description": "Source of Vit E and Se",
+    "images": [
+      "/products/selenavite-0.webp",
+      "/products/selenavite-1.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 2422,
+    "slug": "alfalfa-pellets",
+    "name": "Alfalfa Pellets",
+    "price": 0,
+    "regular": 0,
+    "purchasable": false,
+    "type": "simple",
+    "cats": [
+      "roughages-fibres",
+      "horse"
+    ],
+    "short": "25 kg\nNaturally sun-cured premium Alfalfa Hay in pellet form",
+    "description": "",
+    "images": [
+      "/products/alfalfa-pellets-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 2412,
+    "slug": "browser-feed",
+    "name": "Browser Feed",
+    "price": 118,
+    "regular": 118,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "giraffe",
+      "elephant"
+    ],
+    "short": "23 kg\nFormulated to provide an adequate diet for browser animals like Giraffe, Okapi, and others",
+    "description": "",
+    "images": [
+      "/products/browser-feed-0.webp",
+      "/products/browser-feed-1.webp",
+      "/products/browser-feed-2.webp"
+    ],
+    "sku": "50004220",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1634,
+    "slug": "cell-vital-premium-3-5kg",
+    "name": "Cell-Vital Premium",
+    "price": 278.25,
+    "regular": 278.25,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "electrolytes"
+    ],
+    "short": "3.5kg\nA concentrated trace-mineral and vitamin supplement for horses which helps correct dietary shortfalls of essential micro-nutrients in the diets horses. A Highly Palatable and Potency Protected Supplet® blend which eliminates Sift-Out, Dust and Sludging in the feed bin.",
+    "description": "",
+    "images": [
+      "/products/cell-vital-premium-3-5kg-0.webp",
+      "/products/cell-vital-premium-3-5kg-1.webp"
+    ],
+    "sku": "c0c7c76d30bd",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1633,
+    "slug": "marathon-endurance-4kg",
+    "name": "Marathon Endurance",
+    "price": 278.25,
+    "regular": 278.25,
+    "purchasable": true,
+    "type": "variable",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "electrolytes"
+    ],
+    "short": "4kg\nMarathon Endurance™ was formulated in conjunction with leading Endurance Riders. It is highly palatable, non-dusty and does not sift-out or sludge in the feed. Concentrated Trace-Minerals and Vitamin Supplement with Additional Vitamin E, Iron and Organic Selenium Especially for Endurance Horses. The ‘All-in-One’ Supplement formulated especially for Endurance Training and Competition for horses fed on grain, chaff and hay based diets which are low to meet the needs for long distance competition – all you have to add is bone minerals and salt relative to exercise needs!",
+    "description": "",
+    "images": [
+      "/products/marathon-endurance-4kg-0.webp",
+      "/products/marathon-endurance-4kg-1.webp"
+    ],
+    "sku": "f457c545a9de",
+    "attributes": [
+      {
+        "name": "Size",
+        "terms": [
+          "4 kg",
+          "10 kg"
+        ]
+      }
+    ],
+    "inStock": true,
+    "variations": [
+      {
+        "id": 2488,
+        "label": "4kg",
+        "price": 278.25
+      },
+      {
+        "id": 2489,
+        "label": "10kg",
+        "price": 766.5
+      }
+    ]
+  },
+  {
+    "id": 1632,
+    "slug": "cell-iron-3-5kg",
+    "name": "Cell-Iron",
+    "price": 183.75,
+    "regular": 183.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "therapeutics"
+    ],
+    "short": "3.5kg\nA dry, pelleted iron supplement for Athletic Horses to make up shortfalls in low or inadequate grain and hay based diets. Cell-Iron® is an innovative way to supplement the diet of a race horse with additional iron, Vitamin B12 and folic acid which have roles as blood formation co-factors.",
+    "description": "",
+    "images": [
+      "/products/cell-iron-3-5kg-0.webp"
+    ],
+    "sku": "642e92efb794",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1631,
+    "slug": "electro-dex-30lbs",
+    "name": "Electro Dex",
+    "price": 304.5,
+    "regular": 304.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "electrolytes"
+    ],
+    "short": "30lbs\nSource of electrolyte",
+    "description": "",
+    "images": [
+      "/products/electro-dex-30lbs-0.webp",
+      "/products/electro-dex-30lbs-1.webp"
+    ],
+    "sku": "67c6a1e7ce56",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1630,
+    "slug": "one-ac-equine-200g",
+    "name": "One-AC Equine",
+    "price": 141.75,
+    "regular": 141.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "electrolytes"
+    ],
+    "short": "200g\nSweating agent",
+    "description": "",
+    "images": [
+      "/products/one-ac-equine-200g-0.webp"
+    ],
+    "sku": "d9d4f495e875",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1629,
+    "slug": "iodide-powder-organic-1lb",
+    "name": "Iodide Powder (Organic)",
+    "price": 99.75,
+    "regular": 99.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "electrolytes"
+    ],
+    "short": "1lb\nNutritional source of iodine for animals in iodine depleted zones",
+    "description": "",
+    "images": [
+      "/products/iodide-powder-organic-1lb-0.webp",
+      "/products/iodide-powder-organic-1lb-1.webp"
+    ],
+    "sku": "6c8349cc7260",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1628,
+    "slug": "dmg-3000-1-81kg",
+    "name": "DMG 3000",
+    "price": 304.5,
+    "regular": 304.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "therapeutics",
+      "camel-supplements",
+      "therapeutics-2"
+    ],
+    "short": "1.81kg\nImmune, muscle and respiratory support",
+    "description": "",
+    "images": [
+      "/products/dmg-3000-1-81kg-0.webp",
+      "/products/dmg-3000-1-81kg-1.webp"
+    ],
+    "sku": "f7177163c833",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1627,
+    "slug": "dmso-gel-90-454g",
+    "name": "DMSO Gel 90%",
+    "price": 52.5,
+    "regular": 52.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "therapeutics",
+      "camel-supplements",
+      "therapeutics-2"
+    ],
+    "short": "454g\nIncrease the permiability of skin for absorption",
+    "description": "",
+    "images": [
+      "/products/dmso-gel-90-454g-0.webp",
+      "/products/dmso-gel-90-454g-1.webp"
+    ],
+    "sku": "17e62166fc85",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1626,
+    "slug": "fura-zone-dressing-nitrofurazone-wound-dressing-1lb",
+    "name": "Fura-Zone Dressing (Nitrofurazone Wound Dressing)",
+    "price": 68.25,
+    "regular": 68.25,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "therapeutics",
+      "camel-supplements",
+      "therapeutics-2"
+    ],
+    "short": "1lb\nAntibacterial preparation for topical application",
+    "description": "",
+    "images": [
+      "/products/fura-zone-dressing-nitrofurazone-wound-dressing-1lb-0.webp",
+      "/products/fura-zone-dressing-nitrofurazone-wound-dressing-1lb-1.webp"
+    ],
+    "sku": "a1d0c6e83f02",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1625,
+    "slug": "sodium-ascorbate-vit-c-injection-100ml-2",
+    "name": "Sodium Ascorbate (Vit. C) Injection",
+    "price": 47.25,
+    "regular": 47.25,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "immune-support",
+      "therapeutics",
+      "camel-supplements",
+      "immune-support-2",
+      "therapeutics-2"
+    ],
+    "short": "100ml\nSource for Vit. C for immune support",
+    "description": "",
+    "images": [
+      "/products/sodium-ascorbate-vit-c-injection-100ml-2-0.webp",
+      "/products/sodium-ascorbate-vit-c-injection-100ml-2-1.webp"
+    ],
+    "sku": "3416a75f4cea",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1624,
+    "slug": "thiamine-hcl-vit-b1-injection-100ml",
+    "name": "Thiamine HCL (Vit. B1) Injection",
+    "price": 81.9,
+    "regular": 81.9,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "therapeutics",
+      "camel-supplements",
+      "therapeutics-2"
+    ],
+    "short": "100ml\nSource of vit B1 important for performance of the animal",
+    "description": "",
+    "images": [
+      "/products/thiamine-hcl-vit-b1-injection-100ml-0.webp",
+      "/products/thiamine-hcl-vit-b1-injection-100ml-1.webp"
+    ],
+    "sku": "d645920e395f",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1623,
+    "slug": "vitamin-b-complex-150-injection-100ml",
+    "name": "Vitamin B Complex 150 Injection",
+    "price": 70.35,
+    "regular": 70.35,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "therapeutics",
+      "camel-supplements",
+      "therapeutics-2"
+    ],
+    "short": "100ml\nSource of vit. B complex that is important to maintain all biological activities of the animal",
+    "description": "",
+    "images": [
+      "/products/vitamin-b-complex-150-injection-100ml-0.webp",
+      "/products/vitamin-b-complex-150-injection-100ml-1.webp"
+    ],
+    "sku": "d67d8ab4f4c1",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1622,
+    "slug": "banamine-solution-50mg-ml-100ml",
+    "name": "Banamine Solution (50mg/mL)",
+    "price": 126,
+    "regular": 126,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "therapeutics",
+      "camel-supplements",
+      "therapeutics-2"
+    ],
+    "short": "100ml",
+    "description": "",
+    "images": [
+      "/products/banamine-solution-50mg-ml-100ml-0.webp"
+    ],
+    "sku": "a5771bce93e2",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1621,
+    "slug": "homoplus-30ml",
+    "name": "Homoplus",
+    "price": 78.75,
+    "regular": 78.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "therapeutics",
+      "camel-supplements",
+      "therapeutics-2"
+    ],
+    "short": "30ml",
+    "description": "",
+    "images": [
+      "/products/homoplus-30ml-0.webp"
+    ],
+    "sku": "a5bfc9e07964",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1620,
+    "slug": "zimecterin-gold-oral-paste-7-35g",
+    "name": "Zimecterin Gold Oral Paste",
+    "price": 82.95,
+    "regular": 82.95,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "therapeutics",
+      "camel-supplements",
+      "therapeutics-2"
+    ],
+    "short": "7.35g\nZimecterin Gold is approved by the FDA to eliminate 61 species and stages of equine parasites, including tapeworms. Zimecterin Gold combines ivermectin 1.55% and praziquantel 7.75% and is safe for horses and foals over 2 months of age. Each 7.35 g tube of Zimecterin Gold treats horses up to 1,250 lb.",
+    "description": "",
+    "images": [
+      "/products/zimecterin-gold-oral-paste-7-35g-0.webp"
+    ],
+    "sku": "19ca14e7ea63",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1619,
+    "slug": "dexium-2-bimeda-100ml",
+    "name": "Dexium 2% Bimeda",
+    "price": 47.25,
+    "regular": 47.25,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "therapeutics",
+      "camel-supplements",
+      "therapeutics-2"
+    ],
+    "short": "100ml\nDexamethasone Solution is a synthetic analogue of prednisolone, having similar but more potent anti-inflammatory therapeutic action and diversified hormonal and metabolic effects.",
+    "description": "",
+    "images": [
+      "/products/dexium-2-bimeda-100ml-0.webp",
+      "/products/dexium-2-bimeda-100ml-1.webp"
+    ],
+    "sku": "1c383cd30b7c",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1618,
+    "slug": "dmg-1500-equine-oral-paste-30g",
+    "name": "DMG 1500 Equine Oral Paste",
+    "price": 36.75,
+    "regular": 36.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "therapeutics"
+    ],
+    "short": "30g\nDimethylglycine. Horse Respiratory Supplement to Increase Horse’s Liveliness and Metabolic System",
+    "description": "",
+    "images": [
+      "/products/dmg-1500-equine-oral-paste-30g-0.webp",
+      "/products/dmg-1500-equine-oral-paste-30g-1.webp"
+    ],
+    "sku": "e369853df766",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1612,
+    "slug": "bcs-3kg",
+    "name": "BCS",
+    "price": 220.5,
+    "regular": 220.5,
+    "purchasable": true,
+    "type": "variable",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "muscle-joint-hoof-and-coat-health",
+      "camel-supplements",
+      "muscle-joint-hoof-and-coat-health-2"
+    ],
+    "short": "3kg\nFor the Nutritional Support of Collagen and Elastic Tissue in Exercising Horses. Provides a source of supplementary nutrients that may be low or inadequate in the grain and hay based diets of horses necessary to maintain optimum strength, flexibility and resilience of collagen tissue in the lungs, tendons, and ligaments of racing and performance horses.",
+    "description": "",
+    "images": [
+      "/products/bcs-3kg-0.webp",
+      "/products/bcs-3kg-1.webp"
+    ],
+    "sku": "33e75ff09dd6",
+    "attributes": [
+      {
+        "name": "Size",
+        "terms": [
+          "3kg",
+          "1kg",
+          "2.5kg"
+        ]
+      }
+    ],
+    "inStock": true,
+    "variations": [
+      {
+        "id": 2671,
+        "label": "3kg",
+        "price": 472.5
+      },
+      {
+        "id": 2672,
+        "label": "1kg",
+        "price": 220.5
+      },
+      {
+        "id": 2673,
+        "label": "2.5kg",
+        "price": 609
+      }
+    ]
+  },
+  {
+    "id": 1610,
+    "slug": "hoof-seal-500ml",
+    "name": "Hoof-Seal",
+    "price": 73.5,
+    "regular": 73.5,
+    "purchasable": true,
+    "type": "variable",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "muscle-joint-hoof-and-coat-health"
+    ],
+    "short": "500ml\n2L\nWith Breathable, Biodegradable Polyurethane. Hoof-Seal® is an innovative hoof preparation which has high durability when applied to the hooves of horses working on both synthetic and turf track surfaces.A world first formulation containing natural protective wood oils and porous, breathable, biodegradable POLYURETHANE that provides a thin, wear resistant film which helps to minimise moisture variations within the hooves to help prevent drying out and cracks in hot weather and excessive softening in wet weather.",
+    "description": "",
+    "images": [
+      "/products/hoof-seal-500ml-0.webp",
+      "/products/hoof-seal-500ml-1.webp"
+    ],
+    "sku": "4e732ced3463",
+    "attributes": [
+      {
+        "name": "Size",
+        "terms": [
+          "500ml",
+          "2L"
+        ]
+      }
+    ],
+    "inStock": true,
+    "variations": [
+      {
+        "id": 2667,
+        "label": "500ml",
+        "price": 73.5
+      },
+      {
+        "id": 2668,
+        "label": "2L",
+        "price": 241.5
+      }
+    ]
+  },
+  {
+    "id": 1608,
+    "slug": "redi-flex-3kg",
+    "name": "Redi-Flex",
+    "price": 273,
+    "regular": 273,
+    "purchasable": true,
+    "type": "variable",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "muscle-joint-hoof-and-coat-health"
+    ],
+    "short": "3kg\n1kg\nRedi-Flex is a new total joint health supplement with a comprehensive list of joint-active ingredients. Redi-Flex has multiple actions to help joint health and function with an affordable cost per dose.",
+    "description": "",
+    "images": [
+      "/products/redi-flex-3kg-0.webp",
+      "/products/redi-flex-3kg-1.webp"
+    ],
+    "sku": "1ff1de774005",
+    "attributes": [
+      {
+        "name": "Size",
+        "terms": [
+          "3kg",
+          "1kg"
+        ]
+      }
+    ],
+    "inStock": true,
+    "variations": [
+      {
+        "id": 2662,
+        "label": "3kg",
+        "price": 640.5
+      },
+      {
+        "id": 2663,
+        "label": "1kg",
+        "price": 273
+      }
+    ]
+  },
+  {
+    "id": 1606,
+    "slug": "kleen-sheen-1l",
+    "name": "Kleen Sheen",
+    "price": 68.25,
+    "regular": 68.25,
+    "purchasable": true,
+    "type": "variable",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "muscle-joint-hoof-and-coat-health",
+      "camel-supplements",
+      "muscle-joint-hoof-and-coat-health-2"
+    ],
+    "short": "1L\n5L\nShampoo with built-in conditioner and colour highlighter Saves time in washing – non-soap formulation quickly foams to lift out dirt and scurf.",
+    "description": "",
+    "images": [
+      "/products/kleen-sheen-1l-0.webp"
+    ],
+    "sku": "b6d767d2f8ed",
+    "attributes": [
+      {
+        "name": "Size",
+        "terms": [
+          "1L",
+          "5L"
+        ]
+      }
+    ],
+    "inStock": true,
+    "variations": [
+      {
+        "id": 2658,
+        "label": "1L",
+        "price": 68.25
+      },
+      {
+        "id": 2659,
+        "label": "5L",
+        "price": 262.5
+      }
+    ]
+  },
+  {
+    "id": 1605,
+    "slug": "kevin-bacon-hoof-formula-5kg",
+    "name": "Kevin Bacon Hoof Formula",
+    "price": 346.5,
+    "regular": 346.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "muscle-joint-hoof-and-coat-health"
+    ],
+    "short": "5kg\nHoof Formula is a unique and specific optimal nutritional supplement that accelerates horn growth and improves horn quality.",
+    "description": "",
+    "images": [
+      "/products/kevin-bacon-hoof-formula-5kg-0.webp",
+      "/products/kevin-bacon-hoof-formula-5kg-1.webp"
+    ],
+    "sku": "3c59dc048e88",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1604,
+    "slug": "muscle-xl-10kg",
+    "name": "Muscle XL",
+    "price": 315,
+    "regular": 315,
+    "purchasable": true,
+    "type": "variable",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "muscle-joint-hoof-and-coat-health"
+    ],
+    "short": "10kg\nMuscle Amino Acid Supplement with Vitamin E for Horses",
+    "description": "",
+    "images": [
+      "/products/muscle-xl-10kg-0.webp",
+      "/products/muscle-xl-10kg-1.webp"
+    ],
+    "sku": "98f137082101",
+    "attributes": [
+      {
+        "name": "Size",
+        "terms": [
+          "2.5kg",
+          "10kg"
+        ]
+      }
+    ],
+    "inStock": true,
+    "variations": [
+      {
+        "id": 2654,
+        "label": "2.5kg",
+        "price": 315
+      },
+      {
+        "id": 2655,
+        "label": "10kg",
+        "price": 997.5
+      }
+    ]
+  },
+  {
+    "id": 1602,
+    "slug": "cell-e-premium-3kg",
+    "name": "Cell-E Premium",
+    "price": 556.5,
+    "regular": 556.5,
+    "purchasable": true,
+    "type": "variable",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "muscle-joint-hoof-and-coat-health"
+    ],
+    "short": "3kg\nFor optimum muscle strength for all racing and performance horses and for fertility in broodmares on diets low or inadequate in Vitamin E and selenium. In contrast to many other selenium containing antioxidants, Cell-E PREMIUM® contains only organic amino acid chelated selenium in selenium yeast for improved uptake. This helps ensure no risk of selenium toxicity at the maximum dose rates recommended, as compared with inorganic chemical selenites and selenates used in other supplements. The excretion of any excess intakes of organic selenium in urine and droppings is completely safe for the soil and waterway environment.",
+    "description": "",
+    "images": [
+      "/products/cell-e-premium-3kg-0.webp",
+      "/products/cell-e-premium-3kg-1.webp"
+    ],
+    "sku": "6f4922f45568",
+    "attributes": [
+      {
+        "name": "Size",
+        "terms": [
+          "3kg",
+          "6kg"
+        ]
+      }
+    ],
+    "inStock": true,
+    "variations": [
+      {
+        "id": 2506,
+        "label": "3kg",
+        "price": 556.5
+      },
+      {
+        "id": 2507,
+        "label": "6kg",
+        "price": 840
+      }
+    ]
+  },
+  {
+    "id": 1600,
+    "slug": "energy-gold-5l",
+    "name": "Energy Gold",
+    "price": 178.5,
+    "regular": 178.5,
+    "purchasable": true,
+    "type": "variable",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "muscle-joint-hoof-and-coat-health"
+    ],
+    "short": "5 L\n20 L\nEnergy Gold™ is a highly palatable source of fresh, cold-pressed pure Omega-3, Omega-6 and Omega-9 fatty acids, blended in an optimum ratio to make-up shortfalls of these important fats in grain and hay based diets fed to race horses. It provides a source of fat as a concentrated aerobic energy for horses which cannot consume a large bulk of feed, or for horses requiring extra ‘cool’ energy to complement energy from grain starches and proteins.",
+    "description": "",
+    "images": [
+      "/products/energy-gold-5l-0.webp",
+      "/products/energy-gold-5l-1.webp",
+      "/products/energy-gold-5l-2.webp",
+      "/products/energy-gold-5l-3.webp"
+    ],
+    "sku": "c74d97b01eae",
+    "attributes": [
+      {
+        "name": "Size",
+        "terms": [
+          "5L",
+          "20L"
+        ]
+      }
+    ],
+    "inStock": true,
+    "variations": [
+      {
+        "id": 2501,
+        "label": "5L",
+        "price": 178.5
+      },
+      {
+        "id": 2502,
+        "label": "20L",
+        "price": 603.75
+      }
+    ]
+  },
+  {
+    "id": 1599,
+    "slug": "cell-osteo-3-5kg-2",
+    "name": "Cell-Osteo",
+    "price": 126,
+    "regular": 126,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "bone-health",
+      "muscle-joint-hoof-and-coat-health"
+    ],
+    "short": "3.5 kg\nInnovative formulation to ensure strong bones and joints formulated with Calcium, Phosphorous, Magnesium, Vitamin A and Vitamin D Supplement for horses. Cell-Osteo® is formulated as a source of major bone minerals that may be low, imbalanced or poorly available in high grain and fat boosted diets (calcium and magnesium) and high lucerne based diets where phosphorus is often inadequate, to maintain daily blood and bone reserves in pregnant mares, lactating mares, growing horses, as well as horses in training to help maintain and ensure optimum muscle-skeletal strength and soundness.",
+    "description": "",
+    "images": [
+      "/products/cell-osteo-3-5kg-2-0.webp",
+      "/products/cell-osteo-3-5kg-2-1.webp"
+    ],
+    "sku": "9bf31c7ff062",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1597,
+    "slug": "storm-equus-3kg",
+    "name": "STORM® Equus",
+    "price": 997.5,
+    "regular": 997.5,
+    "purchasable": true,
+    "type": "variable",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "muscle-joint-hoof-and-coat-health"
+    ],
+    "short": "3 kg\n12 kg\nSTORM® Equus is a unique scientifically proven feed supplement that features ProCarnosine® to aid training and performance, by targeting muscle acidosis, calcium sensitivity and oxidative stress in muscle during intense exercise",
+    "description": "",
+    "images": [
+      "/products/storm-equus-3kg-0.webp",
+      "/products/storm-equus-3kg-1.webp"
+    ],
+    "sku": "c51ce410c124",
+    "attributes": [
+      {
+        "name": "Size",
+        "terms": [
+          "3kg",
+          "12kg"
+        ]
+      }
+    ],
+    "inStock": true,
+    "variations": [
+      {
+        "id": 2492,
+        "label": "3kg",
+        "price": 997.5
+      },
+      {
+        "id": 2493,
+        "label": "12kg",
+        "price": 3675
+      }
+    ]
+  },
+  {
+    "id": 1596,
+    "slug": "gastro-coat-3kg",
+    "name": "Gastro-Coat",
+    "price": 215.25,
+    "regular": 215.25,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "digestive-health"
+    ],
+    "short": "3kg\nA Dietary Supplement of Natural Compounds for the Gastro-Intestinal Tract of Horses. Gastro-Coat® contains natural mucilage compounds that assist saliva in maintaining normal physiological and optimum digestive conditions within the stomach and upper small intestine of horses. These compounds are inherently low in feed mixes containing grains and protein meals in ready-mixed and stable-mixed feeds fed to horses in training. Heat processing of grains further damages the natural mucilages which help to maintain optimum conditions for digestion. When supplemented in the feed, natural mucilages may help the action of chewing and salivation to maintain normal gastric and upper intestinal function.",
+    "description": "",
+    "images": [
+      "/products/gastro-coat-3kg-0.webp",
+      "/products/gastro-coat-3kg-1.webp"
+    ],
+    "sku": "c20ad4d76fe9",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1594,
+    "slug": "cell-grow-3-5kg",
+    "name": "Cell-Grow",
+    "price": 178.5,
+    "regular": 178.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "bone-health"
+    ],
+    "short": "3.5kg\nConcentrated Mineral, Trace-Mineral and Vitamin Supplement for Breeding and Growing Horses. Cell-Grow® is an innovative 3 Supplet® pellet blend of separate nutrient groups which mixes well into grain, pellets and textured hard feeds, eliminating waste from sift-out, dust, blow-out from paddock feeders as horses feed and most importantly, prevent nutrient interactions between trace-minerals and vitamins as occurs with powdered and liquid supplements.",
+    "description": "",
+    "images": [
+      "/products/cell-grow-3-5kg-0.webp"
+    ],
+    "sku": "d3d9446802a4",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1592,
+    "slug": "z-lytes-oral-electrolyte-10kg",
+    "name": "Z-Lytes Oral Electrolyte",
+    "price": 165,
+    "regular": 165,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "zabeel-essentials",
+      "electrolytes",
+      "camel-supplements",
+      "electrolytes-2",
+      "zabeel-essentials-2"
+    ],
+    "short": "10kg\nFor Horses & Camels",
+    "description": "",
+    "images": [
+      "/products/z-lytes-oral-electrolyte-10kg-0.webp",
+      "/products/z-lytes-oral-electrolyte-10kg-1.webp"
+    ],
+    "sku": "c9f0f895fb98",
+    "attributes": [
+      {
+        "name": "Size",
+        "terms": [
+          "10kg",
+          "20kg"
+        ]
+      }
+    ],
+    "inStock": true
+  },
+  {
+    "id": 1591,
+    "slug": "z-lytes-honey-gel-electrolyte-75g",
+    "name": "Z-Lytes Honey Gel Electrolyte",
+    "price": 31.5,
+    "regular": 31.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "zabeel-essentials",
+      "electrolytes"
+    ],
+    "short": "75g\nFor horses and camels",
+    "description": "",
+    "images": [
+      "/products/z-lytes-honey-gel-electrolyte-75g-0.webp",
+      "/products/z-lytes-honey-gel-electrolyte-75g-1.webp"
+    ],
+    "sku": "8f14e45fceea",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1589,
+    "slug": "de-sander",
+    "name": "De-Sander",
+    "price": 141.75,
+    "regular": 141.75,
+    "purchasable": true,
+    "type": "variable",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "zabeel-essentials",
+      "digestive-health"
+    ],
+    "short": "3kg & 10kg\nNatural Psyllium Pellets. Scientifically proven to minimize the risks of Sand Colic",
+    "description": "",
+    "images": [
+      "/products/de-sander-0.webp",
+      "/products/de-sander-1.webp"
+    ],
+    "sku": "e4da3b7fbbce",
+    "attributes": [
+      {
+        "name": "Size",
+        "terms": [
+          "3kg",
+          "10kg"
+        ]
+      }
+    ],
+    "inStock": true,
+    "variations": [
+      {
+        "id": 2072,
+        "label": "3kg",
+        "price": 141.75
+      },
+      {
+        "id": 2073,
+        "label": "10kg",
+        "price": 435.75
+      }
+    ]
+  },
+  {
+    "id": 1588,
+    "slug": "zabeel-c-450g",
+    "name": "Zabeel-C",
+    "price": 42,
+    "regular": 42,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "zabeel-essentials",
+      "immune-support",
+      "camel-supplements",
+      "immune-support-2",
+      "zabeel-essentials-2"
+    ],
+    "short": "450g\nAntioxidant for Horses",
+    "description": "",
+    "images": [
+      "/products/zabeel-c-450g-0.webp",
+      "/products/zabeel-c-450g-1.webp"
+    ],
+    "sku": "a87ff679a2f3",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1587,
+    "slug": "zabeel-corn-oil-5l",
+    "name": "Zabeel Corn Oil",
+    "price": 73.5,
+    "regular": 73.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "zabeel-essentials",
+      "camel-supplements",
+      "zabeel-essentials-2"
+    ],
+    "short": "5L\nHigh quality Corn Oil free from cholesterol and aflatoxin",
+    "description": "High quality Corn Oil free from cholesterol and aflatoxin",
+    "images": [
+      "/products/zabeel-corn-oil-5l-0.webp",
+      "/products/zabeel-corn-oil-5l-1.webp"
+    ],
+    "sku": "eccbc87e4b5c",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1586,
+    "slug": "zabeel-olive-oil-extra-virgin-4l",
+    "name": "Zabeel Olive Oil (Extra Virgin)",
+    "price": 110.25,
+    "regular": 110.25,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "zabeel-essentials",
+      "camel-supplements",
+      "zabeel-essentials-2"
+    ],
+    "short": "4L\nNaturally Rich in Antioxidants. First Cold Pressed from Premium Harvest. Guaranteed Low Levels of Acidity: Less Than 0.8%",
+    "description": "First cold pressed from premium harvest Naturally rich in antioxidants",
+    "images": [
+      "/products/zabeel-olive-oil-extra-virgin-4l-0.webp",
+      "/products/zabeel-olive-oil-extra-virgin-4l-1.webp"
+    ],
+    "sku": "c81e728d9d4c",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1585,
+    "slug": "zabeel-honey-500ml",
+    "name": "Zabeel Honey",
+    "price": 23.1,
+    "regular": 23.1,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "supplements",
+      "horse-supplements",
+      "zabeel-essentials",
+      "camel-supplements",
+      "zabeel-essentials-2"
+    ],
+    "short": "500g\n100% Natural Honey from Hatta, United Arab Emirates",
+    "description": "100% Natural Honey from Hatta, United Arab Emirates",
+    "images": [
+      "/products/zabeel-honey-500ml-0.webp",
+      "/products/zabeel-honey-500ml-1.webp",
+      "/products/zabeel-honey-500ml-2.webp"
+    ],
+    "sku": "c4ca4238a0b9",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1249,
+    "slug": "duck-pellets",
+    "name": "Duck Feed",
+    "price": 84,
+    "regular": 84,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "poultry-feed",
+      "duck"
+    ],
+    "short": "25kg\nAvailable in high quality pelleted feed which is important to maximise the growth rate and feed efficiency of ducks.",
+    "description": "",
+    "images": [
+      "/products/duck-pellets-0.webp",
+      "/products/duck-pellets-1.webp",
+      "/products/duck-pellets-2.webp"
+    ],
+    "sku": "2ba8698b7943",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1248,
+    "slug": "broiler-finisher-pellets-18",
+    "name": "Broiler Finisher Pellets 18%",
+    "price": 76.65,
+    "regular": 76.65,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "poultry-feed",
+      "chicken"
+    ],
+    "short": "25kg\nWe offer a specialised and complete range of feeds (Broiler Starter Crumbs, Broiler Finisher Pellets, Meat Maker and Egg Maker Layer) to\nmeet the individual needs of chicken in any type or purpose.",
+    "description": "",
+    "images": [
+      "/products/broiler-finisher-pellets-18-0.webp",
+      "/products/broiler-finisher-pellets-18-1.webp",
+      "/products/broiler-finisher-pellets-18-2.webp"
+    ],
+    "sku": "39e4973ba332",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1247,
+    "slug": "egg-maker-layer-17",
+    "name": "Egg Maker Layer 17%",
+    "price": 72.45,
+    "regular": 72.45,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "poultry-feed",
+      "chicken"
+    ],
+    "short": "25kg\nWe offer a specialised and complete range of feeds (Broiler Starter Crumbs, Broiler Finisher Pellets, Meat Maker and Egg Maker Layer) to\nmeet the individual needs of chicken in any type or purpose.",
+    "description": "",
+    "images": [
+      "/products/egg-maker-layer-17-0.webp",
+      "/products/egg-maker-layer-17-1.webp",
+      "/products/egg-maker-layer-17-2.webp"
+    ],
+    "sku": "e6d8545daa42",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1246,
+    "slug": "meat-maker-2",
+    "name": "Meat Maker – 2",
+    "price": 78.5,
+    "regular": 78.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "poultry-feed",
+      "chicken"
+    ],
+    "short": "25kg\nWe offer a specialised and complete range of feeds (Broiler Starter Crumbs, Broiler Finisher Pellets, Meat Maker and Egg Maker Layer) to meet the individual needs of chicken in any type or purpose.",
+    "description": "",
+    "images": [
+      "/products/meat-maker-2-0.webp",
+      "/products/meat-maker-2-1.webp",
+      "/products/meat-maker-2-2.webp"
+    ],
+    "sku": "905056c1ac1d",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1245,
+    "slug": "meat-maker-1",
+    "name": "Meat Maker – 1",
+    "price": 79.8,
+    "regular": 79.8,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "poultry-feed",
+      "chicken"
+    ],
+    "short": "25kg\nWe offer a specialised and complete range of feeds (Broiler Starter Crumbs, Broiler Finisher Pellets, Meat Maker and Egg Maker Layer) to meet the individual needs of chicken in any type or purpose.",
+    "description": "",
+    "images": [
+      "/products/meat-maker-1-0.webp",
+      "/products/meat-maker-1-1.webp",
+      "/products/meat-maker-1-2.webp"
+    ],
+    "sku": "5eac43aceba4",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1244,
+    "slug": "gazelle-pellets",
+    "name": "Gazelle Pellets",
+    "price": 52.5,
+    "regular": 52.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "safari-feed",
+      "gazelle"
+    ],
+    "short": "25kg\nA widely accepted diet for gazelles for many years which is specifically formulated to meet their nutritional needs",
+    "description": "",
+    "images": [
+      "/products/gazelle-pellets-0.webp",
+      "/products/gazelle-pellets-1.webp",
+      "/products/gazelle-pellets-2.webp"
+    ],
+    "sku": "2c89109d4217",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1243,
+    "slug": "gazelle-bran-mix",
+    "name": "Gazelle Bran Mix",
+    "price": 36.75,
+    "regular": 36.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "safari-feed",
+      "gazelle"
+    ],
+    "short": "15kg\nA widely accepted diet for gazelles for many years which is specifically formulated to meet their nutritional needs",
+    "description": "",
+    "images": [
+      "/products/gazelle-bran-mix-0.webp"
+    ],
+    "sku": "e1d5be1c7f2f",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1241,
+    "slug": "ostrich-maintenance-mt",
+    "name": "Ostrich Feed",
+    "price": 84,
+    "regular": 84,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "ostrich"
+    ],
+    "short": "23kg\nDifferent range of feeds (starter, maintenance and breeder) formulated as a complete diet for ostrich.",
+    "description": "",
+    "images": [
+      "/products/ostrich-maintenance-mt-0.webp"
+    ],
+    "sku": "1c65cef3dfd1",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1240,
+    "slug": "quail-layer-24-pellets",
+    "name": "Quail Layer 24% Pellets",
+    "price": 52.5,
+    "regular": 52.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "quail"
+    ],
+    "short": "25kg\nWe offer a specialised and complete range of feeds (Starter Mash and Crumble, Finisher and Layer Crumbles) to meet the individual needs of quail in any type or purpose.",
+    "description": "",
+    "images": [
+      "/products/quail-layer-24-pellets-0.webp",
+      "/products/quail-layer-24-pellets-1.webp",
+      "/products/quail-layer-24-pellets-2.webp"
+    ],
+    "sku": "a9078e865336",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1239,
+    "slug": "quail-finisher-24-crumbs",
+    "name": "Quail Finisher 24% Crumbs",
+    "price": 52.5,
+    "regular": 52.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "quail"
+    ],
+    "short": "25kg\nWe offer a specialised and complete range of feeds (Starter Mash and Crumble, Finisher and Layer Crumbles) to meet the individual needs of quail in any type or purpose.",
+    "description": "",
+    "images": [
+      "/products/quail-finisher-24-crumbs-0.webp",
+      "/products/quail-finisher-24-crumbs-1.webp",
+      "/products/quail-finisher-24-crumbs-2.webp"
+    ],
+    "sku": "b3ba8f1bee12",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1238,
+    "slug": "quail-starter-26-crumbs",
+    "name": "Quail Starter 26% Crumbs",
+    "price": 52.5,
+    "regular": 52.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "quail"
+    ],
+    "short": "25kg\nWe offer a specialised and complete range of feeds (Starter Mash and Crumble, Finisher and Layer Crumbles) to meet the individual needs of quail in any type or purpose.",
+    "description": "",
+    "images": [
+      "/products/quail-starter-26-crumbs-0.webp",
+      "/products/quail-starter-26-crumbs-1.webp",
+      "/products/quail-starter-26-crumbs-2.webp"
+    ],
+    "sku": "d38901788c53",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1237,
+    "slug": "quail-starter-28-mash",
+    "name": "Quail Starter 28% Mash",
+    "price": 52.5,
+    "regular": 52.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "quail"
+    ],
+    "short": "25kg\nWe offer a specialised and complete range of feeds (Starter Mash and Crumble, Finisher and Layer Crumbles) to meet the individual needs of quail in any type or purpose.",
+    "description": "",
+    "images": [
+      "/products/quail-starter-28-mash-0.webp",
+      "/products/quail-starter-28-mash-1.webp",
+      "/products/quail-starter-28-mash-2.webp"
+    ],
+    "sku": "a9eb812238f7",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1236,
+    "slug": "pigeon-feed-pellets",
+    "name": "Pigeon Feed Pellets",
+    "price": 58.8,
+    "regular": 58.8,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "pigeon"
+    ],
+    "short": "20kg\nHighest in demand bird feed with different ranges specifically tailored to meet the needs of a wide variety of pigeons from breeder/layers, to growers and for those aiming for physical strength and speed.",
+    "description": "",
+    "images": [
+      "/products/pigeon-feed-pellets-0.webp",
+      "/products/pigeon-feed-pellets-1.webp",
+      "/products/pigeon-feed-pellets-2.webp"
+    ],
+    "sku": "7bccfde7714a",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1235,
+    "slug": "pigeon-feed",
+    "name": "Pigeon Feed",
+    "price": 54.6,
+    "regular": 54.6,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "pigeon"
+    ],
+    "short": "20kg\nHighest in demand bird feed with different ranges specifically tailored to meet the needs of a wide variety of pigeons from breeder/layers, to growers and for those aiming for physical strength and speed.",
+    "description": "",
+    "images": [
+      "/products/pigeon-feed-0.webp",
+      "/products/pigeon-feed-1.webp",
+      "/products/pigeon-feed-2.webp"
+    ],
+    "sku": "9996535e0725",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1234,
+    "slug": "pigeon-feed-breeder",
+    "name": "Pigeon Feed Breeder",
+    "price": 110.25,
+    "regular": 110.25,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "pigeon"
+    ],
+    "short": "20kg\nHighest in demand bird feed with different ranges specifically tailored to meet the needs of a wide variety of pigeons from breeder/layers, to growers and for those aiming for physical strength and speed.",
+    "description": "",
+    "images": [
+      "/products/pigeon-feed-breeder-0.webp",
+      "/products/pigeon-feed-breeder-1.webp",
+      "/products/pigeon-feed-breeder-2.webp"
+    ],
+    "sku": "81dc9bdb52d0",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1233,
+    "slug": "pigeon-feed-grower",
+    "name": "Pigeon Feed Grower",
+    "price": 73.5,
+    "regular": 73.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "pigeon"
+    ],
+    "short": "20kg\nHighest in demand bird feed with different ranges specifically tailored to meet the needs of a wide variety of pigeons from breeder/layers, to growers and for those aiming for physical strength and speed.",
+    "description": "",
+    "images": [
+      "/products/pigeon-feed-grower-0.webp",
+      "/products/pigeon-feed-grower-1.webp",
+      "/products/pigeon-feed-grower-2.webp"
+    ],
+    "sku": "e034fb6b66aa",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1232,
+    "slug": "pigeon-feed-plus",
+    "name": "Pigeon Feed Plus",
+    "price": 75.6,
+    "regular": 75.6,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "pigeon"
+    ],
+    "short": "20kg\nHighest in demand bird feed with different ranges specifically tailored to meet the needs of a wide variety of pigeons from breeder/layers, to growers and for those aiming for physical strength and speed.",
+    "description": "",
+    "images": [
+      "/products/pigeon-feed-plus-0.webp",
+      "/products/pigeon-feed-plus-1.webp",
+      "/products/pigeon-feed-plus-2.webp"
+    ],
+    "sku": "e53a0a2978c2",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1231,
+    "slug": "gamebird-feed",
+    "name": "Gamebird feed",
+    "price": 94.5,
+    "regular": 94.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "gamebird"
+    ],
+    "short": "23kg\nSpecifically designed for breeders and well formulated based upon specifically chosen ingredients and manufacturing techniques.",
+    "description": "",
+    "images": [
+      "/products/gamebird-feed-0.webp",
+      "/products/gamebird-feed-1.webp",
+      "/products/gamebird-feed-2.webp"
+    ],
+    "sku": "6c14da109e29",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1230,
+    "slug": "houbara-low-protein-lp",
+    "name": "Houbara Low Protein – LP",
+    "price": 199.5,
+    "regular": 199.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "houbara"
+    ],
+    "short": "23kg\nScientifically formulated feeds especially designed for Houbara breeders.",
+    "description": "",
+    "images": [
+      "/products/houbara-low-protein-lp-0.webp",
+      "/products/houbara-low-protein-lp-1.webp",
+      "/products/houbara-low-protein-lp-2.webp"
+    ],
+    "sku": "4122cb13c7a4",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1229,
+    "slug": "houbara-high-protein-hp",
+    "name": "Houbara High Protein – HP",
+    "price": 288.75,
+    "regular": 288.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "houbara"
+    ],
+    "short": "23\nScientifically formulated feeds especially designed for Houbara breeders.",
+    "description": "",
+    "images": [
+      "/products/houbara-high-protein-hp-0.webp",
+      "/products/houbara-high-protein-hp-1.webp",
+      "/products/houbara-high-protein-hp-2.webp"
+    ],
+    "sku": "310ce61c90f3",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1228,
+    "slug": "zabeel-houbara-feed",
+    "name": "Zabeel Houbara Feed",
+    "price": 99.75,
+    "regular": 99.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "houbara"
+    ],
+    "short": "23kg\nScientifically formulated feeds especially designed for Houbara breeders.",
+    "description": "",
+    "images": [
+      "/products/zabeel-houbara-feed-0.webp",
+      "/products/zabeel-houbara-feed-1.webp",
+      "/products/zabeel-houbara-feed-2.webp"
+    ],
+    "sku": "eb86d510361f",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1227,
+    "slug": "flamingo-free-range",
+    "name": "Flamingo Free Range",
+    "price": 72.45,
+    "regular": 72.45,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "avian-feed",
+      "flamingo"
+    ],
+    "short": "23kg\nCan be fed as a staple diet for the flamingos which has a nutritionally balanced formulation.",
+    "description": "",
+    "images": [
+      "/products/flamingo-free-range-0.webp",
+      "/products/flamingo-free-range-1.webp",
+      "/products/flamingo-free-range-2.webp"
+    ],
+    "sku": "c4851e8e2644",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1226,
+    "slug": "premium-goat-sheep-pellets-18",
+    "name": "Premium Goat & Sheep Pellets 18%",
+    "price": 49.35,
+    "regular": 49.35,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "ruminants-feed",
+      "sheep-and-goat"
+    ],
+    "short": "25kg\nComplete nutrition to meet the growth and production requirements of sheep and goats.",
+    "description": "",
+    "images": [
+      "/products/premium-goat-sheep-pellets-18-0.webp"
+    ],
+    "sku": "3210ddbeaa16",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1225,
+    "slug": "goat-sheep-pellets-18",
+    "name": "Goat & Sheep Pellets 18%",
+    "price": 50.4,
+    "regular": 50.4,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "ruminants-feed",
+      "sheep-and-goat"
+    ],
+    "short": "25kg\nComplete nutrition to meet the growth and production requirements of sheep and goats.",
+    "description": "",
+    "images": [
+      "/products/goat-sheep-pellets-18-0.webp"
+    ],
+    "sku": "25df35de87aa",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1224,
+    "slug": "goat-sheep-pellets-15",
+    "name": "Goat & Sheep Pellets 15%",
+    "price": 46.2,
+    "regular": 46.2,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "ruminants-feed",
+      "sheep-and-goat"
+    ],
+    "short": "25kg\nComplete nutrition to meet the growth and production requirements of sheep and goats.",
+    "description": "",
+    "images": [
+      "/products/goat-sheep-pellets-15-0.webp"
+    ],
+    "sku": "68d13cf26c4b",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1223,
+    "slug": "calf-starter-mix",
+    "name": "Calf Starter Mix",
+    "price": 94.5,
+    "regular": 94.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "ruminants-feed",
+      "cattle"
+    ],
+    "short": "23kg\nScientifically formulated with high palatability to promote good intake and rumen development. The unique formulation with balanced nutritional content provides good source of energy and protein to enhance muscle growth, development and weight gain.",
+    "description": "",
+    "images": [
+      "/products/calf-starter-mix-0.webp"
+    ],
+    "sku": "43cca4b3de20",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1222,
+    "slug": "dairy-mix",
+    "name": "Dairy Mix",
+    "price": 91.35,
+    "regular": 91.35,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "ruminants-feed",
+      "cattle"
+    ],
+    "short": "25kg\nIncludes precised formulations that contain a high specification mineral premix to meet the requirements of high yielding and high genetic merit dairy cattle.",
+    "description": "",
+    "images": [
+      "/products/dairy-mix-0.webp",
+      "/products/dairy-mix-1.webp",
+      "/products/dairy-mix-2.webp"
+    ],
+    "sku": "3a029f04d76d",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1221,
+    "slug": "d-18-pellets",
+    "name": "D-18 Pellets",
+    "price": 57.75,
+    "regular": 57.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "ruminants-feed",
+      "cattle"
+    ],
+    "short": "23kg\nIncludes precised formulations that contain a high specification mineral premix to meet the requirements of high yielding and high genetic merit dairy cattle.",
+    "description": "",
+    "images": [
+      "/products/d-18-pellets-0.webp",
+      "/products/d-18-pellets-1.webp",
+      "/products/d-18-pellets-2.webp"
+    ],
+    "sku": "1d72310edc00",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1220,
+    "slug": "camel-m-mix",
+    "name": "Camel M-Mix",
+    "price": 99.75,
+    "regular": 99.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "camel-feed",
+      "beauty"
+    ],
+    "short": "20kg\nHigh-quality balanced formula especially designed for camel beauty.",
+    "description": "",
+    "images": [
+      "/products/camel-m-mix-0.webp",
+      "/products/camel-m-mix-1.webp",
+      "/products/camel-m-mix-2.webp"
+    ],
+    "sku": "b24d516bb65a",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1219,
+    "slug": "camel-t-mix",
+    "name": "Camel T-Mix",
+    "price": 68.25,
+    "regular": 68.25,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "camel-feed",
+      "racing"
+    ],
+    "short": "20kg\nTop-quality balanced nutrition for performance camels.",
+    "description": "",
+    "images": [
+      "/products/camel-t-mix-0.webp",
+      "/products/camel-t-mix-1.webp",
+      "/products/camel-t-mix-2.webp"
+    ],
+    "sku": "2715518c8759",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1218,
+    "slug": "camel-b-mix",
+    "name": "Camel B-Mix",
+    "price": 75.6,
+    "regular": 75.6,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "camel-feed",
+      "breeding-camel-feed"
+    ],
+    "short": "20kg\nOptimal nutrition for Breeding Camels to increase reproductive performance.",
+    "description": "",
+    "images": [
+      "/products/camel-b-mix-0.webp",
+      "/products/camel-b-mix-1.webp",
+      "/products/camel-b-mix-2.webp"
+    ],
+    "sku": "3f67fd97162d",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1217,
+    "slug": "camel-g-mix",
+    "name": "Camel G-Mix",
+    "price": 78.75,
+    "regular": 78.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "camel-feed",
+      "breeding-camel-feed"
+    ],
+    "short": "20kg\nNutrient-dense formula for young camels for proper growth and development.",
+    "description": "",
+    "images": [
+      "/products/camel-g-mix-0.webp",
+      "/products/camel-g-mix-1.webp",
+      "/products/camel-g-mix-2.webp"
+    ],
+    "sku": "6a61d423d02a",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1216,
+    "slug": "camel-r-mix",
+    "name": "Camel R-Mix",
+    "price": 63,
+    "regular": 63,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "camel-feed",
+      "breeding-camel-feed",
+      "racing",
+      "daily",
+      "senior-camel-feed"
+    ],
+    "short": "20kg\nStraight cereal blend for camels at rest or in light training",
+    "description": "",
+    "images": [
+      "/products/camel-r-mix-0.webp",
+      "/products/camel-r-mix-1.webp",
+      "/products/camel-r-mix-2.webp"
+    ],
+    "sku": "3948ead63a9f",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1215,
+    "slug": "camel-s-mix",
+    "name": "Camel S-Mix",
+    "price": 63,
+    "regular": 63,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "camel-feed",
+      "breeding-camel-feed",
+      "racing",
+      "daily",
+      "senior-camel-feed"
+    ],
+    "short": "20kg\nHigh-quality processed cereal blend for optimum digestion suitable for all camels.",
+    "description": "",
+    "images": [
+      "/products/camel-s-mix-0.webp",
+      "/products/camel-s-mix-1.webp",
+      "/products/camel-s-mix-2.webp"
+    ],
+    "sku": "a4d2f0d23dcc",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1214,
+    "slug": "camel-daily-mix",
+    "name": "Camel Daily Mix",
+    "price": 49.35,
+    "regular": 49.35,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "camel-feed",
+      "breeding-camel-feed",
+      "racing",
+      "daily",
+      "senior-camel-feed"
+    ],
+    "short": "25kg\nHigh-protein concentrate feed fortified with vitamins and minerals.",
+    "description": "",
+    "images": [
+      "/products/camel-daily-mix-0.webp",
+      "/products/camel-daily-mix-1.webp",
+      "/products/camel-daily-mix-2.webp"
+    ],
+    "sku": "c8ba76c27926",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1213,
+    "slug": "ch-alf-m",
+    "name": "CH-ALF-M",
+    "price": 70.35,
+    "regular": 70.35,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "senior",
+      "fibres",
+      "roughages-fibres",
+      "horse"
+    ],
+    "short": "15kg\nA unique combination of precision cut wheaten chaff and alfalfa pellets lightly coated with molasses.",
+    "description": "",
+    "images": [
+      "/products/ch-alf-m-0.webp",
+      "/products/ch-alf-m-1.webp",
+      "/products/ch-alf-m-2.webp"
+    ],
+    "sku": "33ceb07bf4ee",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1212,
+    "slug": "ch-g-m",
+    "name": "CH-G-M",
+    "price": 63,
+    "regular": 63,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "senior",
+      "fibres",
+      "roughages-fibres",
+      "horse"
+    ],
+    "short": "10kg\nPrecision cut wheaten chaff with garlic powder and lightly coated with molasses.",
+    "description": "",
+    "images": [
+      "/products/ch-g-m-0.webp",
+      "/products/ch-g-m-1.webp",
+      "/products/ch-g-m-2.webp"
+    ],
+    "sku": "a01610228fe9",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1211,
+    "slug": "wean-pellets",
+    "name": "Wean Pellets",
+    "price": 141.75,
+    "regular": 141.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "breeding"
+    ],
+    "short": "25kg\nConcentrated source of protein, energy, fibre, vitamins and minerals designed to meet the special requirements of the young growing horse.",
+    "description": "",
+    "images": [
+      "/products/wean-pellets-0.webp",
+      "/products/wean-pellets-1.webp",
+      "/products/wean-pellets-2.webp"
+    ],
+    "sku": "285ab9448d27",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1210,
+    "slug": "zabeel-stud",
+    "name": "Zabeel Stud",
+    "price": 79.8,
+    "regular": 79.8,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "breeding"
+    ],
+    "short": "20kg\nAll-round mix for broodmares, stallions and foals.",
+    "description": "",
+    "images": [
+      "/products/zabeel-stud-0.webp",
+      "/products/zabeel-stud-1.webp",
+      "/products/zabeel-stud-2.webp"
+    ],
+    "sku": "f7cade80b7cc",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1209,
+    "slug": "zabeel-endurance",
+    "name": "Zabeel Endurance",
+    "price": 110.25,
+    "regular": 110.25,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "endurance"
+    ],
+    "short": "20kg\nHigh in fermentable fibres and cool-energy fat formulation for endurance horses.",
+    "description": "",
+    "images": [
+      "/products/zabeel-endurance-0.webp",
+      "/products/zabeel-endurance-1.webp",
+      "/products/zabeel-endurance-2.webp"
+    ],
+    "sku": "7e7e69ea3384",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1208,
+    "slug": "zabeel-365",
+    "name": "Zabeel 365",
+    "price": 54.6,
+    "regular": 54.6,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "flat-racing",
+      "show-jumping-dressage-polo",
+      "breeding",
+      "senior"
+    ],
+    "short": "20kg\nComplete feed for maintenance and light work horses.",
+    "description": "",
+    "images": [
+      "/products/zabeel-365-0.webp",
+      "/products/zabeel-365-1.webp",
+      "/products/zabeel-365-2.webp"
+    ],
+    "sku": "a58149d355f0",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1207,
+    "slug": "equine-super-pellets",
+    "name": "Equine Super Pellets",
+    "price": 49.35,
+    "regular": 49.35,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "flat-racing",
+      "senior"
+    ],
+    "short": "20kg\nHigh-Energy Pelleted Feed.",
+    "description": "",
+    "images": [
+      "/products/equine-super-pellets-0.webp",
+      "/products/equine-super-pellets-1.webp",
+      "/products/equine-super-pellets-2.webp"
+    ],
+    "sku": "4e4e53aa0802",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1206,
+    "slug": "the-champion-mix",
+    "name": "The Champion Mix",
+    "price": 94.5,
+    "regular": 94.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "flat-racing",
+      "show-jumping-dressage-polo",
+      "beauty-arabian-horse-show"
+    ],
+    "short": "25kg\nNutrient-dense, complete feed suitable for all disciplines and ages.",
+    "description": "",
+    "images": [
+      "/products/the-champion-mix-0.webp",
+      "/products/the-champion-mix-1.webp",
+      "/products/the-champion-mix-2.webp"
+    ],
+    "sku": "144a3f71a03a",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1081,
+    "slug": "bullet",
+    "name": "Bullet",
+    "price": 105,
+    "regular": 105,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "flat-racing"
+    ],
+    "short": "20kg\nUltra-advanced racehorse mix.",
+    "description": "",
+    "images": [
+      "/products/bullet-0.webp",
+      "/products/bullet-1.webp",
+      "/products/bullet-2.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1010,
+    "slug": "zabeel-eco",
+    "name": "Zabeel Eco-Gut",
+    "price": 94.5,
+    "regular": 94.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "flat-racing",
+      "endurance",
+      "show-jumping-dressage-polo",
+      "breeding",
+      "senior"
+    ],
+    "short": "20kg\nA coarse-textured mix high in easily digested fibre, and low in starch and sugar.",
+    "description": "",
+    "images": [
+      "/products/zabeel-eco-0.webp",
+      "/products/zabeel-eco-1.webp",
+      "/products/zabeel-eco-2.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 1003,
+    "slug": "zabeel-gp",
+    "name": "Zabeel GP",
+    "price": 78.75,
+    "regular": 78.75,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "flat-racing",
+      "endurance",
+      "show-jumping-dressage-polo",
+      "breeding",
+      "senior"
+    ],
+    "short": "20kg\nHigh-fibre nutrient-dense formula for horses in light work.",
+    "description": "",
+    "images": [
+      "/products/zabeel-gp-0.webp",
+      "/products/zabeel-gp-1.webp",
+      "/products/zabeel-gp-2.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 826,
+    "slug": "timothy-hay",
+    "name": "Timothy Hay",
+    "price": 157.5,
+    "regular": 157.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "fibres",
+      "roughages-fibres",
+      "horse",
+      "camel",
+      "ruminants",
+      "safari"
+    ],
+    "short": "Approx. weight: 45–50 kg\n1st cut, premium equine grade hay from USA",
+    "description": "",
+    "images": [
+      "/products/timothy-hay-0.webp",
+      "/products/timothy-hay-1.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 825,
+    "slug": "alfalfa-hay-premium",
+    "name": "Alfalfa Hay (Premium)",
+    "price": 168,
+    "regular": 168,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "fibres",
+      "roughages-fibres",
+      "horse",
+      "camel",
+      "ruminants",
+      "safari"
+    ],
+    "short": "20kg\nPremium grade, second and third cut hay from USA",
+    "description": "",
+    "images": [
+      "/products/alfalfa-hay-premium-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 823,
+    "slug": "oaten-hay",
+    "name": "Oaten Hay",
+    "price": 115.5,
+    "regular": 115.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "fibres",
+      "roughages-fibres",
+      "horse",
+      "camel",
+      "safari"
+    ],
+    "short": "20kg\nPremium grade hay from Australia",
+    "description": "",
+    "images": [
+      "/products/oaten-hay-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 822,
+    "slug": "rhodes-hay-big-bale-tonnage",
+    "name": "Rhodes Hay (Big Bale – Tonnage)",
+    "price": 2310,
+    "regular": 2310,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "fibres",
+      "roughages-fibres",
+      "horse",
+      "camel",
+      "ruminants",
+      "safari"
+    ],
+    "short": "20kg\nPremium grass from Pakistan",
+    "description": "",
+    "images": [
+      "/products/rhodes-hay-big-bale-tonnage-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 821,
+    "slug": "crau-hay-bl",
+    "name": "Crau Hay (BL)",
+    "price": 115.5,
+    "regular": 115.5,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "fibres",
+      "roughages-fibres",
+      "horse",
+      "camel",
+      "safari"
+    ],
+    "short": "20kg\nPremium grade from France",
+    "description": "",
+    "images": [
+      "/products/crau-hay-bl-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 820,
+    "slug": "chopped-alfalfa-hay",
+    "name": "Chopped Alfalfa Hay",
+    "price": 39.9,
+    "regular": 39.9,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "fibres",
+      "roughages-fibres",
+      "horse",
+      "camel"
+    ],
+    "short": "10kg\nPremium grade, second and third cut hay from USA",
+    "description": "",
+    "images": [
+      "/products/chopped-alfalfa-hay-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 811,
+    "slug": "chopped-timothy-hay",
+    "name": "Chopped Timothy Hay",
+    "price": 34.65,
+    "regular": 34.65,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "fibres",
+      "roughages-fibres",
+      "horse",
+      "camel"
+    ],
+    "short": "10kg\n1st cut, premium equine grade hay from USA",
+    "description": "",
+    "images": [
+      "/products/chopped-timothy-hay-0.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 808,
+    "slug": "timothy-hay-all-purpose",
+    "name": "Timothy Hay All-Purpose",
+    "price": 147,
+    "regular": 147,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "fibres",
+      "roughages-fibres",
+      "horse",
+      "camel",
+      "ruminants",
+      "safari"
+    ],
+    "short": "Approx. weight: 45–50 kg\n1st cut, premium equine grade hay from USA",
+    "description": "",
+    "images": [
+      "/products/timothy-hay-all-purpose-0.webp",
+      "/products/timothy-hay-all-purpose-1.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 804,
+    "slug": "zabeel-low-starch",
+    "name": "Zabeel Low Starch",
+    "price": 131.25,
+    "regular": 131.25,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "flat-racing",
+      "endurance",
+      "show-jumping-dressage-polo",
+      "breeding",
+      "senior"
+    ],
+    "short": "23kg\nHigh-fibre, low starch diet ideal for horses prone to laminitis and in summer season.",
+    "description": "",
+    "images": [
+      "/products/zabeel-low-starch-0.webp",
+      "/products/zabeel-low-starch-1.webp",
+      "/products/zabeel-low-starch-2.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 799,
+    "slug": "zabeel-race-light",
+    "name": "Zabeel Race Light",
+    "price": 91.35,
+    "regular": 91.35,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "flat-racing"
+    ],
+    "short": "20kg\nNutrient-dense flexi feed for race horses in light or moderate work.",
+    "description": "",
+    "images": [
+      "/products/zabeel-race-light-0.webp",
+      "/products/zabeel-race-light-1.webp",
+      "/products/zabeel-race-light-2.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  },
+  {
+    "id": 515,
+    "slug": "zabeel-race-mix",
+    "name": "Zabeel Race Mix",
+    "price": 100.8,
+    "regular": 100.8,
+    "purchasable": true,
+    "type": "simple",
+    "cats": [
+      "feeds",
+      "horse-feed",
+      "flat-racing"
+    ],
+    "short": "20kg\nHigh-energy balanced feed especially designed for racing Thoroughbreds.",
+    "description": "Long Description 3 in fermentable fibres and fat formulation. High 3 in fermentable fibres and fat formulation. High 3 in fermentable fibres and fat formulation. High 3 in fermentable fibres and fat formulation.",
+    "images": [
+      "/products/zabeel-race-mix-0.webp",
+      "/products/zabeel-race-mix-1.webp",
+      "/products/zabeel-race-mix-2.webp"
+    ],
+    "sku": "",
+    "attributes": [],
+    "inStock": true
+  }
+]
