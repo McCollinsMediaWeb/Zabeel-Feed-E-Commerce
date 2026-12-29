@@ -1,9 +1,27 @@
 import type { NextConfig } from "next";
 import { withPayload } from "@payloadcms/next/withPayload";
+const siteHost = (() => {
+  try {
+    return process.env.NEXT_PUBLIC_SITE_URL ? new URL(process.env.NEXT_PUBLIC_SITE_URL).hostname : null;
+  } catch {
+    return null;
+  }
+})();
+
+const remoteHosts = [
+  "*.public.blob.vercel-storage.com",
+  "zabeel-feed.vercel.app",
+  "zabeelfeed.ae",
+  "www.zabeelfeed.ae",
+  "zabeelfeed.com",
+  "www.zabeelfeed.com",
+  ...(siteHost ? [siteHost] : []),
+];
+
 const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
-    remotePatterns: [{ protocol: "https", hostname: "*.public.blob.vercel-storage.com" }],
+    remotePatterns: [...new Set(remoteHosts)].map((hostname) => ({ protocol: "https" as const, hostname })),
   },
   async headers() {
     return [

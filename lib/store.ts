@@ -23,8 +23,20 @@ export async function payloadClient() {
   return getPayload({ config });
 }
 
-export const mediaUrl = (m: unknown): string | undefined =>
-  m && typeof m === "object" && "url" in m ? ((m as { url?: string | null }).url ?? undefined) : undefined;
+export const mediaUrl = (m: unknown): string | undefined => {
+  if (!m || typeof m !== "object" || !("url" in m)) return undefined;
+  const raw = (m as { url?: string | null }).url;
+  if (!raw) return undefined;
+  // Normalize same-origin Payload file proxy URLs to relative paths so Next.js Image Optimization
+  // works on localhost, Vercel Preview URLs, and every production domain without host mismatches.
+  if (raw.startsWith("http://") || raw.startsWith("https://")) {
+    try {
+      const u = new URL(raw);
+      if (u.pathname.startsWith("/api/media/file/")) return `${u.pathname}${u.search}`;
+    } catch {}
+  }
+  return raw;
+};
 
 const hasStr = (v: unknown): v is string => typeof v === "string" && v.trim().length > 0;
 const lines = (t?: string | null) => (t ? t.split("\n").map((s) => s.trim()).filter(Boolean) : undefined);
