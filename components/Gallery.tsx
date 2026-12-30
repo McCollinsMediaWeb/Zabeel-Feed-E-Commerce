@@ -26,7 +26,7 @@ export default function Gallery({ images, name }: { images: string[]; name: stri
           <Image
             key={src}
             src={src}
-            alt={k === 0 ? name : ""}
+            alt={k === 0 ? name : `${name} — view ${k + 1}`}
             fill
             priority={k === 0}
             sizes="(min-width:1024px) 50vw, 100vw"

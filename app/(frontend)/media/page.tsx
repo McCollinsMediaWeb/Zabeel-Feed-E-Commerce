@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import PageHead from "@/components/PageHead";
 import Reveal from "@/components/Reveal";
-import { getPage } from "@/lib/store";
+import { getArabicAvailability, getPage } from "@/lib/store";
+import { getLang } from "@/lib/lang-server";
+import { pageAlternates } from "@/lib/seo";
 
 const SPAN: Record<string, string> = {
   wide: "md:col-span-8 aspect-[16/9]",
@@ -12,10 +14,12 @@ const SPAN: Record<string, string> = {
 };
 
 export async function generateMetadata(): Promise<Metadata> {
-  const p = await getPage("media");
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const p = await getPage("media", lang);
   return {
     title: { absolute: p?.seoTitle || "Zabeel Feed facility Margham | Gallery" },
     description: p?.seoDesc || p?.intro,
+    alternates: pageAlternates("/media", lang, ar.pages.includes("media")),
   };
 }
 

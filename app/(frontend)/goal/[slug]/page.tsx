@@ -3,8 +3,11 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import PageHead from "@/components/PageHead";
 import ProductGrid from "@/components/ProductGrid";
+import { JsonLd } from "@/components/JsonLd";
 import { liveGoals } from "@/lib/catalog";
-import { getCatalog } from "@/lib/store";
+import { getArabicAvailability, getCatalog } from "@/lib/store";
+import { getLang } from "@/lib/lang-server";
+import { breadcrumbJsonLd, pageAlternates } from "@/lib/seo";
 import B2BCard from "@/components/B2BCard";
 
 export const dynamicParams = true;
@@ -13,14 +16,22 @@ export function generateStaticParams() {
   return liveGoals.map((g) => ({ slug: g.slug }));
 }
 export async function generateMetadata({ params }: P): Promise<Metadata> {
-  const { liveGoals } = await getCatalog();
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const { liveGoals } = await getCatalog(lang);
   const s = (await params).slug;
   const goal = liveGoals.find((x) => x.slug === s);
-  return goal ? { title: { absolute: goal.seoTitle ?? `${goal.label} | Zabeel Feed` }, description: goal.blurb } : {};
+  return goal
+    ? {
+        title: { absolute: goal.seoTitle ?? `${goal.label} | Zabeel Feed` },
+        description: goal.blurb,
+        alternates: pageAlternates(`/goal/${goal.slug}`, lang, ar.goals.includes(goal.slug)),
+      }
+    : {};
 }
 
 export default async function GoalPage({ params }: P) {
-  const { categories, liveGoals, productsFor } = await getCatalog();
+  const lang = await getLang();
+  const { categories, liveGoals, productsFor } = await getCatalog(lang);
   const s = (await params).slug;
   const goal = liveGoals.find((x) => x.slug === s);
   if (!goal) notFound();
@@ -32,6 +43,7 @@ export default async function GoalPage({ params }: P) {
 
   return (
     <>
+      <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Shop by goal", path: "/goal" }, { name: goal.label, path: `/goal/${goal.slug}` }], lang)} />
       <PageHead crumbs={[{ href: "/", label: "Home" }, { href: "/goal", label: "Shop by goal" }, { label: goal.label }]} accent={goal.group} title={goal.label} intro={goal.blurb} numeral={items.length} />
       <section className="bg-white">
         <div className="wrap">

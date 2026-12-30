@@ -4,23 +4,34 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import PageHead from "@/components/PageHead";
 import ProductGrid from "@/components/ProductGrid";
+import { JsonLd } from "@/components/JsonLd";
 import { ArrowNE } from "@/components/icons";
 import B2BCard from "@/components/B2BCard";
 import { categories } from "@/lib/catalog";
-import { getCatalog } from "@/lib/store";
+import { getArabicAvailability, getCatalog } from "@/lib/store";
+import { getLang } from "@/lib/lang-server";
+import { breadcrumbJsonLd, pageAlternates } from "@/lib/seo";
 
 export const dynamicParams = true;
 export function generateStaticParams() {
   return categories.map((c) => ({ category: c.slug }));
 }
 export async function generateMetadata({ params }: { params: Promise<{ category: string }> }): Promise<Metadata> {
-  const { getCategory } = await getCatalog();
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const { getCategory } = await getCatalog(lang);
   const c = getCategory((await params).category);
-  return c ? { title: { absolute: c.seoTitle ?? `${c.title} | Zabeel Feed` }, description: c.seoDesc ?? c.intro } : {};
+  return c
+    ? {
+        title: { absolute: c.seoTitle ?? `${c.title} | Zabeel Feed` },
+        description: c.seoDesc ?? c.intro,
+        alternates: pageAlternates(`/shop/${c.slug}`, lang, ar.categories.includes(c.slug)),
+      }
+    : {};
 }
 
 export default async function CategoryPage({ params }: { params: Promise<{ category: string }> }) {
-  const { categories, getCategory, productsFor } = await getCatalog();
+  const lang = await getLang();
+  const { categories, getCategory, productsFor } = await getCatalog(lang);
   const cat = getCategory((await params).category);
   if (!cat) notFound();
   const items = productsFor(cat.base);
@@ -32,18 +43,19 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
 
   return (
     <>
+      <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Shop", path: "/shop" }, { name: cat.label, path: `/shop/${cat.slug}` }], lang)} />
       <PageHead crumbs={[{ href: "/", label: "Home" }, { href: "/shop", label: "Shop" }, { label: cat.label }]} accent="Zabeel" title={cat.title} numeral={String(idx).padStart(2, "0")} intro={cat.intro} cta={cat.title} />
 
       <section className="bg-white">
         <div className="wrap">
         <div className="grid gap-px bg-ink/10 border border-ink/10 md:grid-cols-12">
           <div className="relative hidden md:block md:col-span-4 bg-white min-h-[320px]">
-            <Image src={cat.image} alt="" fill sizes="33vw" className="object-cover" />
+            <Image src={cat.image} alt={cat.title} fill sizes="33vw" className="object-cover" />
           </div>
           <div className="bg-white md:col-span-8 grid gap-x-10 gap-y-10 p-[clamp(20px,3vw,48px)] sm:grid-cols-2 lg:grid-cols-3 content-start">
             {cat.groups.map((g) => (
               <div key={g.slug}>
-                <p className="label text-ink/50 mb-4">{g.label}</p>
+                <h2 className="label text-ink/50 mb-4">{g.label}</h2>
                 <ul>
                   {g.items.map((l) => {
                     const n = productsFor(l.match).filter((p) => items.includes(p)).length;
@@ -61,7 +73,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
             ))}
             {cat.note && (
               <div>
-                <p className="label text-ink/50 mb-4">{cat.note.label}</p>
+                <h2 className="label text-ink/50 mb-4">{cat.note.label}</h2>
                 <ul>
                   {cat.note.items.map((n) => (
                     <li key={n} className="border-t border-ink/10 py-2.5 text-[15px]">

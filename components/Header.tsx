@@ -66,16 +66,17 @@ export default function Header() {
           <nav className="hidden lg:flex items-center gap-[clamp(18px,2.1vw,34px)] text-[13.5px] tracking-[0.005em] ml-[8vw]" aria-label="Main">
             {NAV.map((n) =>
               n.mega ? (
-                <button
+                <Link
                   key={n.url}
+                  href={lhref(n.url)}
                   onMouseEnter={openMega}
                   onFocus={openMega}
-                  onClick={() => setMega((v) => !v)}
+                  onClick={() => setMega(false)}
                   aria-expanded={mega}
                   className={`relative py-2 transition-colors hover:text-aqua ${pathname.startsWith("/shop") || pathname.startsWith("/product") || pathname.startsWith("/goal") ? "text-aqua" : ""}`}
                 >
                   {navLabel(n.label)}
-                </button>
+                </Link>
               ) : (
                 <Link key={n.url} href={lhref(n.url)} onMouseEnter={closeMega} className={`py-2 transition-colors hover:text-aqua ${pathname === n.url ? "text-aqua" : ""}`}>
                   {navLabel(n.label)}

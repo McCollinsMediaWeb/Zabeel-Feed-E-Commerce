@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import ContactForm from "./ContactForm";
-import { getPage } from "@/lib/store";
+import { getArabicAvailability, getPage } from "@/lib/store";
+import { getLang } from "@/lib/lang-server";
+import { pageAlternates } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const p = await getPage("contact");
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const p = await getPage("contact", lang);
   return {
     title: { absolute: p?.seoTitle || "Contact Zabeel Feed | Showrooms & distributors" },
     description: p?.seoDesc || p?.intro,
+    alternates: pageAlternates("/contact", lang, ar.pages.includes("contact")),
   };
 }
 

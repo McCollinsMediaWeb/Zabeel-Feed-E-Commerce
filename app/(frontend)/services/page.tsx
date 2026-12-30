@@ -2,13 +2,17 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import PageHead from "@/components/PageHead";
 import Reveal from "@/components/Reveal";
-import { getPage } from "@/lib/store";
+import { getArabicAvailability, getPage } from "@/lib/store";
+import { getLang } from "@/lib/lang-server";
+import { pageAlternates } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const p = await getPage("services");
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const p = await getPage("services", lang);
   return {
     title: { absolute: p?.seoTitle || "Animal nutrition consultation UAE | Zabeel Feed" },
     description: p?.seoDesc || p?.intro,
+    alternates: pageAlternates("/services", lang, ar.pages.includes("services")),
   };
 }
 

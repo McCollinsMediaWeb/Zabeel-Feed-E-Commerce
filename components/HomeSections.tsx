@@ -64,7 +64,7 @@ function About({ b }: { b: Block }) {
         </div>
         <Anim a={b.animation} delay={150} className="md:col-span-5">
           <div className="relative aspect-[4/3] overflow-hidden md:aspect-[4/5]">
-            <Image src={img} alt={b.image?.alt ?? "Zabeel Feed"} fill sizes="(min-width:768px) 40vw, 100vw" className="object-cover" />
+            <Image src={img} alt={b.image?.alt || b.label || b.heading || "Zabeel Feed mill and animal nutrition"} fill sizes="(min-width:768px) 40vw, 100vw" className="object-cover" />
           </div>
         </Anim>
       </div>
@@ -178,6 +178,7 @@ function Clients({ b }: { b: Block }) {
 function Facility({ b }: { b: Block }) {
   const slides = ((b.slides ?? []) as Block[]).map((s, k) => ({
     src: mediaUrl(s.image) ?? DEFAULT_SLIDES[k % DEFAULT_SLIDES.length].src,
+    alt: s.image?.alt ?? DEFAULT_SLIDES[k % DEFAULT_SLIDES.length].alt,
     kicker: s.kicker ?? "",
     title: s.title ?? "",
     text: s.text ?? "",
@@ -245,7 +246,7 @@ function TextImage({ b }: { b: Block }) {
         {img && (
           <Anim a={b.animation} delay={120} className={`md:col-span-5 ${left ? "md:order-1 md:col-start-1" : "md:col-start-8"}`}>
             <div className="relative aspect-[4/3] overflow-hidden">
-              <Image src={img} alt={b.image?.alt ?? ""} fill sizes="(min-width:768px) 40vw, 100vw" className="object-cover" />
+              <Image src={img} alt={b.image?.alt || b.heading || ""} fill sizes="(min-width:768px) 40vw, 100vw" className="object-cover" />
             </div>
           </Anim>
         )}
@@ -259,7 +260,7 @@ function Banner({ b }: { b: Block }) {
   if (!img) return null;
   return (
     <section className="relative h-[min(80svh,620px)] min-h-[420px] overflow-hidden bg-navy text-white">
-      <Image src={img} alt={b.image?.alt ?? ""} fill sizes="100vw" className="object-cover" />
+      <Image src={img} alt={b.image?.alt || b.heading || ""} fill sizes="100vw" className="object-cover" />
       <div className="absolute inset-0 bg-gradient-to-t from-navy/80 via-navy/20 to-transparent" />
       <div className="wrap relative flex h-full flex-col justify-end pb-12">
         {b.heading && <h2 className="max-w-[760px] text-[clamp(32px,4vw,72px)] font-light leading-[1]">{b.heading}</h2>}

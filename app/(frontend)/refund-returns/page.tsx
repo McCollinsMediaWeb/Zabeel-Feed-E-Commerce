@@ -1,10 +1,17 @@
 import type { Metadata } from "next";
 import PolicyPage from "@/components/PolicyPage";
-import { getPage } from "@/lib/store";
+import { getArabicAvailability, getPage } from "@/lib/store";
+import { getLang } from "@/lib/lang-server";
+import { pageAlternates } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const p = await getPage("refund-returns");
-  return { title: { absolute: p?.seoTitle || "Refunds and returns | Zabeel Feed" }, description: p?.seoDesc || p?.intro };
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const p = await getPage("refund-returns", lang);
+  return {
+    title: { absolute: p?.seoTitle || "Refunds and returns | Zabeel Feed" },
+    description: p?.seoDesc || p?.intro,
+    alternates: pageAlternates("/refund-returns", lang, ar.pages.includes("refund-returns")),
+  };
 }
 
 export default async function RefundReturns() {

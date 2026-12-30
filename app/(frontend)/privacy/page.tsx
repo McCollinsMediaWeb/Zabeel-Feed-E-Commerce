@@ -1,12 +1,19 @@
 import type { Metadata } from "next";
 import PolicyPage from "@/components/PolicyPage";
-import { getPage } from "@/lib/store";
+import { getArabicAvailability, getPage } from "@/lib/store";
+import { getLang } from "@/lib/lang-server";
+import { pageAlternates } from "@/lib/seo";
 
 // Sections still to be supplied by the client's legal team: payment information,
 // delivery and service providers, cookies, retention and security, privacy requests.
 export async function generateMetadata(): Promise<Metadata> {
-  const p = await getPage("privacy");
-  return { title: { absolute: p?.seoTitle || "Privacy policy | Zabeel Feed" }, description: p?.seoDesc || p?.intro };
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const p = await getPage("privacy", lang);
+  return {
+    title: { absolute: p?.seoTitle || "Privacy policy | Zabeel Feed" },
+    description: p?.seoDesc || p?.intro,
+    alternates: pageAlternates("/privacy", lang, ar.pages.includes("privacy")),
+  };
 }
 
 export default async function Privacy() {

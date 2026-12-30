@@ -3,14 +3,18 @@ import Image from "next/image";
 import Link from "next/link";
 import PageHead from "@/components/PageHead";
 import Reveal from "@/components/Reveal";
-import { getCatalog, getPage } from "@/lib/store";
+import { getArabicAvailability, getCatalog, getPage } from "@/lib/store";
+import { getLang } from "@/lib/lang-server";
+import { pageAlternates } from "@/lib/seo";
 import { ArrowNE } from "@/components/icons";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const p = await getPage("our-brand");
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const p = await getPage("our-brand", lang);
   return {
     title: { absolute: p?.seoTitle || "Premium animal feed brand UAE | Zabeel Feed" },
     description: p?.seoDesc || p?.intro,
+    alternates: pageAlternates("/our-brand", lang, ar.pages.includes("our-brand")),
   };
 }
 

@@ -6,13 +6,17 @@ import ProductGrid from "@/components/ProductGrid";
 import Reveal from "@/components/Reveal";
 import { ArrowNE } from "@/components/icons";
 import B2BCard from "@/components/B2BCard";
-import { getCatalog, getPage } from "@/lib/store";
+import { getArabicAvailability, getCatalog, getPage } from "@/lib/store";
+import { getLang } from "@/lib/lang-server";
+import { pageAlternates } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const p = await getPage("shop");
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const p = await getPage("shop", lang);
   return {
     title: { absolute: p?.seoTitle || "Animal feed store UAE | Zabeel Feed" },
     description: p?.seoDesc || p?.intro,
+    alternates: pageAlternates("/shop", lang, ar.pages.includes("shop")),
   };
 }
 
@@ -35,7 +39,7 @@ export default async function Shop() {
             {categories.map((c, k) => (
               <Reveal key={c.slug} delay={(k % 3) * 80} className="bg-white">
                 <Link href={`/shop/${c.slug}`} className="group relative block aspect-[4/3] overflow-hidden">
-                  <Image src={c.image} alt="" fill sizes="(min-width:768px) 33vw, 50vw" className="object-cover transition-transform duration-[1.4s] ease-[cubic-bezier(.2,.7,.1,1)] group-hover:scale-105" />
+                  <Image src={c.image} alt={c.title} fill sizes="(min-width:768px) 33vw, 50vw" className="object-cover transition-transform duration-[1.4s] ease-[cubic-bezier(.2,.7,.1,1)] group-hover:scale-105" />
                   <div className="absolute inset-0 bg-gradient-to-t from-navy/80 via-navy/15 to-transparent" />
                   <span className="label absolute left-4 top-4 text-white/80">{String(k + 1).padStart(2, "0")}</span>
                   <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-4 lg:p-6 text-white">

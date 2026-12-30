@@ -9,9 +9,11 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CartDrawer from "@/components/CartDrawer";
 import FloatingActions from "@/components/FloatingActions";
+import { JsonLd } from "@/components/JsonLd";
 import { CartProvider } from "@/components/cart";
 import { SiteProvider, type Menu } from "@/components/site";
 import { getCatalog, getSite } from "@/lib/store";
+import { organizationJsonLd } from "@/lib/seo";
 import type { Lang } from "@/lib/i18n";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -54,6 +56,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <style dangerouslySetInnerHTML={{ __html: theme }} />
       </head>
       <body id="top">
+        <JsonLd data={organizationJsonLd(site)} />
         <SiteProvider site={site} menu={menu} lang={activeLang}>
           <CartProvider>
             {site.announcement && (

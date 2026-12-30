@@ -1,10 +1,17 @@
 import Link from "next/link";
 import Image from "next/image";
+import type { Metadata } from "next";
 import HeroVideo from "@/components/HeroVideo";
 import { HomeSections, DEFAULT_BLOCKS, type Block } from "@/components/HomeSections";
-import { getCatalog, getHome, getSite, mediaUrl } from "@/lib/store";
+import { getArabicAvailability, getCatalog, getHome, getSite, mediaUrl } from "@/lib/store";
 import { getLang } from "@/lib/lang-server";
 import { localeHref } from "@/lib/i18n";
+import { pageAlternates } from "@/lib/seo";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  return { alternates: pageAlternates("/", lang, ar.home) };
+}
 
 export default async function Home() {
   const lang = await getLang();
@@ -27,8 +34,8 @@ export default async function Home() {
       <section className="relative h-[max(600px,min(100svh,58vw))] overflow-hidden bg-[#c9d2d8]">
         {useImage ? (
           <>
-            <Image src={image} alt="" fill priority sizes="100vw" className="hidden object-cover md:block" />
-            <Image src={imageMobile!} alt="" fill priority sizes="100vw" className="object-cover md:hidden" />
+            <Image src={image} alt={h.image?.alt || `${line1} ${line2} ${accent}`.trim()} fill priority sizes="100vw" className="hidden object-cover md:block" />
+            <Image src={imageMobile!} alt={h.imageMobile?.alt || h.image?.alt || `${line1} ${line2} ${accent}`.trim()} fill priority sizes="100vw" className="object-cover md:hidden" />
           </>
         ) : (
           <HeroVideo src={mediaUrl(h.video) ?? undefined} mobile={mediaUrl(h.videoMobile) ?? mediaUrl(h.video) ?? undefined} poster={image ?? undefined} />

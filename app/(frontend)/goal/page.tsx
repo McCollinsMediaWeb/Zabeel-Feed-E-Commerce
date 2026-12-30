@@ -4,13 +4,17 @@ import PageHead from "@/components/PageHead";
 import Reveal from "@/components/Reveal";
 import { ArrowNE } from "@/components/icons";
 import { goalsIntro, goalsSeoTitle } from "@/lib/catalog";
-import { getCatalog, getPage } from "@/lib/store";
+import { getArabicAvailability, getCatalog, getPage } from "@/lib/store";
+import { getLang } from "@/lib/lang-server";
+import { pageAlternates } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const p = await getPage("goal");
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const p = await getPage("goal", lang);
   return {
     title: { absolute: p?.seoTitle || goalsSeoTitle },
     description: p?.seoDesc || p?.intro || goalsIntro,
+    alternates: pageAlternates("/goal", lang, ar.pages.includes("goal")),
   };
 }
 

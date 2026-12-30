@@ -1,15 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHead from "@/components/PageHead";
-import { getFaqsDetailed, getPage } from "@/lib/store";
+import { JsonLd } from "@/components/JsonLd";
+import { getArabicAvailability, getFaqsDetailed, getPage } from "@/lib/store";
 import { getLang } from "@/lib/lang-server";
 import { localeHref } from "@/lib/i18n";
+import { faqJsonLd, pageAlternates } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const p = await getPage("faqs");
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const p = await getPage("faqs", lang);
   return {
     title: { absolute: p?.seoTitle || "Animal feed FAQs | Zabeel Feed UAE" },
     description: p?.seoDesc || p?.intro,
+    alternates: pageAlternates("/faqs", lang, ar.faqs),
   };
 }
 
@@ -19,6 +23,7 @@ export default async function Faqs() {
   const faqs = faqData.items;
   return (
     <>
+      {faqs.length > 0 && <JsonLd data={faqJsonLd(faqs)} />}
       <PageHead
         crumbs={[{ href: localeHref(lang, "/"), label: "Home" }, { label: page?.title ?? "FAQs" }]}
         accent={page?.accent ?? "Questions,"}

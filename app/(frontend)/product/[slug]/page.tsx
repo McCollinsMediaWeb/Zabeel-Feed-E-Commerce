@@ -4,10 +4,12 @@ import type { Metadata } from "next";
 import Gallery from "@/components/Gallery";
 import BuyBox from "@/components/BuyBox";
 import ProductCard from "@/components/ProductCard";
+import { JsonLd } from "@/components/JsonLd";
 import { products, summary, lede, packSize, productCopy, isVet as vetOnly } from "@/lib/catalog";
-import { getCatalog } from "@/lib/store";
+import { getArabicAvailability, getCatalog } from "@/lib/store";
 import { getLang } from "@/lib/lang-server";
 import { localeHref } from "@/lib/i18n";
+import { breadcrumbJsonLd, pageAlternates, productJsonLd } from "@/lib/seo";
 
 export const dynamicParams = true;
 type P = { params: Promise<{ slug: string }> };
@@ -15,14 +17,17 @@ export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
 }
 export async function generateMetadata({ params }: P): Promise<Metadata> {
-  const { getProduct } = await getCatalog();
-  const p = getProduct((await params).slug);
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const { getProduct } = await getCatalog(lang);
+  const slug = (await params).slug;
+  const p = getProduct(slug);
   if (!p) return {};
   const pc = productCopy(p);
   return {
     title: pc?.seoTitle ? { absolute: `${pc.seoTitle} | Zabeel Feed` } : p.name,
     description: pc?.seoDesc ?? lede(p, 155),
     openGraph: { images: p.images.slice(0, 1) },
+    alternates: pageAlternates(`/product/${p.slug}`, lang, ar.products.includes(p.slug)),
   };
 }
 
@@ -80,23 +85,17 @@ export default async function ProductPage({ params }: P) {
   const intro = pc?.lede || lede(p);
   const isVet = vetOnly(p);
 
-  const siteOrigin = process.env.NEXT_PUBLIC_SITE_URL || "https://zabeelfeed.com";
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: p.name,
-    image: p.images.map((i) => (i.startsWith("http") ? i : new URL(i, siteOrigin).toString())),
-    description: pc?.lede || summary(p),
-    brand: { "@type": "Brand", name: "Zabeel Feed" },
-    ...(p.purchasable ? { offers: { "@type": "Offer", priceCurrency: "AED", price: p.price, availability: "https://schema.org/InStock" } } : {}),
-  };
+  const crumbs = [
+    { name: "Home", path: "/" },
+    { name: "Shop", path: "/shop" },
+    ...(cat ? [{ name: cat.label, path: `/shop/${cat.slug}` }] : []),
+    { name: p.name, path: `/product/${p.slug}` },
+  ];
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-      />
+      <JsonLd data={productJsonLd(p, cat?.title, lang)} />
+      <JsonLd data={breadcrumbJsonLd(crumbs, lang)} />
       <section className="bg-white">
         <div className="wrap pt-[calc(var(--header-h)+28px)]">
           <nav aria-label="Breadcrumb" className="label flex flex-wrap gap-2 text-ink/60">

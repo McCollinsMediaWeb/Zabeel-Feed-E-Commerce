@@ -2,6 +2,19 @@ import { NextResponse, type NextRequest } from "next/server";
 
 const LANG_COOKIE = "zf_lang";
 
+function isStagingHost(req: NextRequest): boolean {
+  const raw = (req.headers.get("x-forwarded-host") || req.headers.get("host") || req.nextUrl.hostname || "").toLowerCase();
+  const host = raw.split(",")[0]!.trim().split(":")[0]!;
+  return host.endsWith(".vercel.app");
+}
+
+function applyRobots(res: NextResponse, req: NextRequest): NextResponse {
+  if (isStagingHost(req)) {
+    res.headers.set("X-Robots-Tag", "noindex, nofollow");
+  }
+  return res;
+}
+
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
 
@@ -15,7 +28,7 @@ export function middleware(req: NextRequest) {
     pathname === "/icon.png" ||
     /\.[a-zA-Z0-9]+$/.test(pathname)
   ) {
-    return NextResponse.next();
+    return applyRobots(NextResponse.next(), req);
   }
 
   // Next.js re-invokes middleware after NextResponse.rewrite(). Preserve the Arabic
@@ -26,7 +39,7 @@ export function middleware(req: NextRequest) {
     const reqHeaders = new Headers(req.headers);
     reqHeaders.set("x-zf-lang", "ar");
     reqHeaders.set("x-zf-path", prevPath);
-    return NextResponse.next({ request: { headers: reqHeaders } });
+    return applyRobots(NextResponse.next({ request: { headers: reqHeaders } }), req);
   }
 
   // Internal Arabic route prefix: /ar and /ar/... rewrite to the matching English route
@@ -42,7 +55,7 @@ export function middleware(req: NextRequest) {
 
     const res = NextResponse.rewrite(url, { request: { headers: reqHeaders } });
     res.cookies.set(LANG_COOKIE, "ar", { path: "/", sameSite: "lax", maxAge: 60 * 60 * 24 * 365 });
-    return res;
+    return applyRobots(res, req);
   }
 
   const reqHeaders = new Headers(req.headers);
@@ -53,7 +66,7 @@ export function middleware(req: NextRequest) {
   if (req.cookies.get(LANG_COOKIE)?.value === "ar" && req.nextUrl.searchParams.get("lang") === "en") {
     res.cookies.set(LANG_COOKIE, "en", { path: "/", sameSite: "lax", maxAge: 60 * 60 * 24 * 365 });
   }
-  return res;
+  return applyRobots(res, req);
 }
 
 export const config = {

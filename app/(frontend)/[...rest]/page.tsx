@@ -3,17 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageHead from "@/components/PageHead";
-import { getPage } from "@/lib/store";
+import { getArabicAvailability, getPage } from "@/lib/store";
 import { getLang } from "@/lib/lang-server";
 import { localeHref } from "@/lib/i18n";
+import { pageAlternates } from "@/lib/seo";
 
 type P = { params: Promise<{ rest: string[] }> };
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { rest } = await params;
   if (rest.length !== 1) return {};
-  const p = await getPage(rest[0]!);
-  return p ? { title: { absolute: p.seoTitle || `${p.title} | Zabeel Feed` }, description: p.seoDesc || p.intro } : {};
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const p = await getPage(rest[0]!, lang);
+  return p
+    ? {
+        title: { absolute: p.seoTitle || `${p.title} | Zabeel Feed` },
+        description: p.seoDesc || p.intro,
+        alternates: pageAlternates(`/${rest[0]!}`, lang, ar.pages.includes(rest[0]!)),
+      }
+    : {};
 }
 
 export default async function CatchAll({ params }: P) {

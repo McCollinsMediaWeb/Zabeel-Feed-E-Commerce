@@ -662,3 +662,76 @@ const loadCustomPageSlugs = unstable_cache(
   { tags: ["pages"], revalidate: 3600 }
 );
 export const getCustomPageSlugs = cache(() => loadCustomPageSlugs());
+
+/* ------------------------ Arabic equivalent map ------------------------ */
+export type ArabicAvailability = {
+  home: boolean;
+  faqs: boolean;
+  products: string[];
+  categories: string[];
+  goals: string[];
+  pages: string[];
+};
+
+const EMPTY_AR: ArabicAvailability = { home: false, faqs: false, products: [], categories: [], goals: [], pages: [] };
+
+const isDistinctAr = (arVal: unknown, enVal: unknown): boolean =>
+  hasStr(arVal) && arVal.trim() !== (hasStr(enVal) ? enVal.trim() : "");
+
+const loadArabicAvailabilityCached = unstable_cache(
+  async (): Promise<ArabicAvailability> => {
+    const payload = await payloadClient();
+    const [pEn, pAr, cEn, cAr, gEn, gAr, pgEn, pgAr, faqEn, faqAr, homeEn, homeAr] = await Promise.all([
+      payload.find({ collection: "products", locale: "en", fallbackLocale: false, where: { status: { equals: "published" } }, limit: 5000, depth: 0, overrideAccess: true }),
+      payload.find({ collection: "products", locale: "ar", fallbackLocale: false, where: { status: { equals: "published" } }, limit: 5000, depth: 0, overrideAccess: true }),
+      payload.find({ collection: "categories", locale: "en", fallbackLocale: false, limit: 500, depth: 0, overrideAccess: true }),
+      payload.find({ collection: "categories", locale: "ar", fallbackLocale: false, limit: 500, depth: 0, overrideAccess: true }),
+      payload.find({ collection: "goals", locale: "en", fallbackLocale: false, where: { hidden: { not_equals: true } }, limit: 500, depth: 0, overrideAccess: true }).catch(() => ({ docs: [] })),
+      payload.find({ collection: "goals", locale: "ar", fallbackLocale: false, where: { hidden: { not_equals: true } }, limit: 500, depth: 0, overrideAccess: true }).catch(() => ({ docs: [] })),
+      payload.find({ collection: "pages", locale: "en", fallbackLocale: false, limit: 500, depth: 0, overrideAccess: true }).catch(() => ({ docs: [] })),
+      payload.find({ collection: "pages", locale: "ar", fallbackLocale: false, limit: 500, depth: 0, overrideAccess: true }).catch(() => ({ docs: [] })),
+      payload.find({ collection: "faqs", locale: "en", fallbackLocale: false, where: { hidden: { not_equals: true } }, limit: 500, depth: 0, overrideAccess: true }).catch(() => ({ docs: [] })),
+      payload.find({ collection: "faqs", locale: "ar", fallbackLocale: false, where: { hidden: { not_equals: true } }, limit: 500, depth: 0, overrideAccess: true }).catch(() => ({ docs: [] })),
+      payload.findGlobal({ slug: "homepage", locale: "en", fallbackLocale: false, depth: 0, overrideAccess: true }).catch(() => ({})),
+      payload.findGlobal({ slug: "homepage", locale: "ar", fallbackLocale: false, depth: 0, overrideAccess: true }).catch(() => ({})),
+    ]);
+    const hE = homeEn as Doc;
+    const hA = homeAr as Doc;
+    const hasHome =
+      isDistinctAr(hA?.hero?.line1, hE?.hero?.line1) ||
+      isDistinctAr(hA?.hero?.subline, hE?.hero?.subline) ||
+      (Array.isArray(hA?.sections) &&
+        (hA.sections as Doc[]).some((b, i) => {
+          const eb = (Array.isArray(hE?.sections) ? (hE.sections as Doc[])[i] : {}) ?? {};
+          return isDistinctAr(b.heading, eb.heading) || isDistinctAr(b.body, eb.body);
+        }));
+    const faqEnMap = new Map((faqEn.docs as Doc[]).map((d) => [d.id, d]));
+    const hasFaqs = (faqAr.docs as Doc[]).some((f) => {
+      const ef = faqEnMap.get(f.id) ?? {};
+      return isDistinctAr(f.question, ef.question) && isDistinctAr(f.answer, ef.answer);
+    });
+    const filterDistinct = (enDocs: Doc[], arDocs: Doc[], key: string): string[] => {
+      const enMap = new Map(enDocs.map((d) => [d.id, d]));
+      return arDocs.filter((d) => isDistinctAr(d[key], enMap.get(d.id)?.[key])).map((d) => String(d.slug));
+    };
+    return {
+      home: hasHome,
+      faqs: hasFaqs,
+      products: filterDistinct(pEn.docs as Doc[], pAr.docs as Doc[], "name"),
+      categories: filterDistinct(cEn.docs as Doc[], cAr.docs as Doc[], "label"),
+      goals: filterDistinct(gEn.docs as Doc[], gAr.docs as Doc[], "label"),
+      pages: filterDistinct(pgEn.docs as Doc[], pgAr.docs as Doc[], "title"),
+    };
+  },
+  ["ar-availability-v2"],
+  { tags: ["catalog", "pages", "faqs", "site"], revalidate: 3600 }
+);
+
+export const getArabicAvailability = cache(async (): Promise<ArabicAvailability> => {
+  if (!hasDb()) return EMPTY_AR;
+  try {
+    return await loadArabicAvailabilityCached();
+  } catch {
+    return EMPTY_AR;
+  }
+});

@@ -42,7 +42,7 @@ export default function FacilityCarousel({
         <Image
           key={sl.src + k}
           src={sl.src}
-          alt=""
+          alt={sl.alt || sl.title || sl.kicker || "Zabeel Feed facility"}
           fill
           sizes="100vw"
           className={`object-cover transition-[opacity,transform] duration-[1.6s] ease-[cubic-bezier(.2,.7,.1,1)] ${k === i ? "opacity-100 scale-100" : "opacity-0 scale-[1.06]"}`}

@@ -2,15 +2,18 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import PageHead from "@/components/PageHead";
 import Reveal from "@/components/Reveal";
-import { getPage } from "@/lib/store";
+import { getArabicAvailability, getPage } from "@/lib/store";
 import { getLang } from "@/lib/lang-server";
 import { localeHref } from "@/lib/i18n";
+import { pageAlternates } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const p = await getPage("about");
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const p = await getPage("about", lang);
   return {
     title: { absolute: p?.seoTitle || "Zabeel Feed mill Dubai | Our history since 1985" },
     description: p?.seoDesc || p?.intro,
+    alternates: pageAlternates("/about", lang, ar.pages.includes("about")),
   };
 }
 

@@ -3,13 +3,17 @@ import { Suspense } from "react";
 import PageHead from "@/components/PageHead";
 import Reveal from "@/components/Reveal";
 import QuoteForm from "./QuoteForm";
-import { getPage, getSite } from "@/lib/store";
+import { getArabicAvailability, getPage, getSite } from "@/lib/store";
+import { getLang } from "@/lib/lang-server";
+import { pageAlternates } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const p = await getPage("business");
+  const [lang, ar] = await Promise.all([getLang(), getArabicAvailability()]);
+  const p = await getPage("business", lang);
   return {
     title: { absolute: p?.seoTitle || "Bulk and trade animal feed quotes UAE | Zabeel Feed" },
     description: p?.seoDesc || p?.intro,
+    alternates: pageAlternates("/business", lang, ar.pages.includes("business")),
   };
 }
 
